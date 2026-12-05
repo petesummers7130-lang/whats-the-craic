@@ -1502,198 +1502,295 @@ Patrick Spicer - the Big Daddy Spice Tour|Belfast|The Limelight 2|14/11/2027 19:
 Rob Auton|Belfast|The Limelight 2|19/11/2027 19:00|https://www.ticketmaster.ie/rob-auton-belfast-19-11-2027/event/3800655B92EB186E|Arts & Theatre / Comedy / Comedy|https://s1.ticketm.net/dam/a/85e/0badb3e4-2c6e-4039-beb1-7011bc71885e_RETINA_PORTRAIT_16_9.jpg||onsale
 Chris McCausland|Belfast|Waterfront Hall Auditorium|05/12/2027 18:30|https://www.ticketmaster.ie/chris-mccausland-belfast-05-12-2027/event/38006562850C0E9F|Arts & Theatre / Comedy / Comedy|https://s1.ticketm.net/dam/a/830/60b3a2e8-7dfe-41ab-9513-912e7545f830_RETINA_PORTRAIT_16_9.jpg||onsale`;
 
-// title|dates|venue, COUNTY|slug   (whatsonni.com/events, read 7 Nov 2026)
-const WON = `Lecture Series: Northbound - Perspectives on the Languages of Ulster|Sep 24 - Nov 23 2026|GUILDHALL, LONDONDERRY|57773-lecture-series-northbound-perspectives-on-the-languages-of-ulster/guildhall
-Immersive Experiences|May 1 2026 - Mar 31 2027|VARIOUS LOCATIONS, DOWN|57626-immersive-experiences/various-locations
-Guided Walks and Tours|May 23 2026 - Jan 1 2027|VARIOUS LOCATIONS, DOWN|57239-guided-walks-and-tours/various-locations
-The HomePlace Book Club|Sep 6 - Dec 6 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57579-the-homeplace-book-club/seamus-heaney-homeplace
-Early Medieval Ireland and the Kingdom of Latharna|Sep 12 - Nov 13 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57643-early-medieval-ireland-and-the-kingdom-of-latharna/larne-museum-arts-centre
-Flavours of Autumn|Oct 7 - Nov 15 2026|TITANIC BELFAST, BELFAST|57870-flavours-of-autumn/ttianic-befast
-Andrew Ryan: Honest Capacity|Oct 8 2026 - Feb 6 2027|THE MAC, BELFAST|57461-andrew-ryan-honest-capacity/the-mac
-Faith Healer|Oct 10 - Nov 14 2026|LYRIC THEATRE, BELFAST|57731-faith-healer/lyric-theatre
-Agatha Christie's The Hollow|Nov 3 - Nov 7 2026|THE GRAND OPERA HOUSE, BELFAST|57740-agatha-christies-the-hollow/the-grand-opera-house
-Art Exhibition by Trina Hobson|Nov 4 - Dec 12 2026|ARTISANN GALLERY, BELFAST|57888-art-exhibition-by-trina-hobson/artisann-gallery
-Pride and Prejudice & 80's Hits!|Nov 5 - Nov 7 2026|WATERFRONT HALL, BELFAST, BELFAST|57485-pride-and-prejudice-80s-hits/waterfront-hall-belfast
-A Farther Shore|Nov 5 - Nov 7 2026|THE STUDIO AT THE GRAND OPERA HOUSE, BELFAST|57741-a-farther-shore/the-studio-at-the-grand-opera-house
-2nd International Early Watercraft Congress (EWA-2)|Nov 6 - Nov 8 2026|DERRY GUILDHALL, LONDONDERRY|57660-2nd-international-early-watercraft-congress-ewa-2/derry-guildhall
-A Very Victorian Crafty Christmas at the Poor House|Nov 6 - Dec 6 2026|CLIFTON HOUSE, BELFAST|57910-a-very-victorian-crafty-christmas-at-the-poor-house/clifton-house
-Brian Bilston: How To Lay An Egg With A Horse Inside|Nov 6 - Nov 7 2026|SEAMUS HEANEY HOMEPLACE BELLAGHY, LONDONDERRY|56947-brian-bilston-how-to-lay-an-egg-with-a-horse-inside/seamus-heaney-homeplace-bellaghy
-Saturday opening|Nov 7 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57646-saturday-opening/larne-museum-arts-centre
-Audio Stories for Tourist Sites|Mar 26 2026 - Mar 25 2027|VARIOUS, ANTRIM|57117-audio-stories-for-tourist-sites/various
-School of Rock The Musical|Nov 7 2026|THE BURNAVON THEATRE, TYRONE|57360-school-of-rock-the-musical/the-burnavon-theatre
-Ballroom, Latin, Salsa, Swing and Argentine Tango Dance Class.|Sep 14 - Dec 7 2026|DEE STREET COMMUNITY CENTRE, RECREATION HALL (UPSTAIRS), BELFAST|56608-ballroom-latin-salsa-swing-and-argentine-tango-dance-class/dee-street-community-centre-recreation-hall-upstairs
-The Silence of the Lambs|Nov 10 - Nov 14 2026|THE GRAND OPERA HOUSE, BELFAST|57742-the-silence-of-the-lambs/the-grand-opera-house
-Christmas Tree Lights Switch On|Nov 11 2026|MONTALTO ESTATE, DOWN|57873-christmas-tree-lights-switch-on/montalto-estate
-From Cacao to Cask: Neary Nógs x McConnell's|Nov 11 2026|TITANIC BELFAST, BELFAST|57872-from-cacao-to-cask-neary-nogs-x-mcconnells/ttianic-befast
-Knit & Stitch NI|Nov 12 - Nov 15 2026|EIKON EXHIBITION CENTRE, ANTRIM|57748-knit-stitch-ni/eikon-exhibition-centre
-Ballroom, Latin, Salsa, Swing and Argentine Tango Dance Class|Sep 17 - Dec 10 2026|SHORTS RECREATIONAL CLUB, BELFAST|56609-ballroom-latin-salsa-swing-and-argentine-tango-dance-class/shorts-recreational-club
-Michael English in Concert with guest Hugo Duncan|Nov 12 2026|THE BURNAVON THEATRE, TYRONE|56588-michael-english-in-concert-with-guest-hugo-duncan/the-burnavon-theatre
-Ralf Sander - The Perfect Storm|Nov 13 2026 - Feb 13 2027|GOLDEN THREAD GALLERY, BELFAST|57915-ralf-sander-the-perfect-storm/golden-thread-gallery
-Twilight Market|Nov 13 - Nov 14 2026|MONTALTO ESTATE, DOWN|57874-twilight-market/montalto-estate
-Fused Glass Christmas Candle Holder|Nov 14 2026|F.E. MCWILLIAM GALLERY, BANBRIDGE, DOWN|57883-fused-glass-christmas-candle-holder/fe-mcwilliam-gallery-banbridge
-Home Again: Creative Writing Workshop with Stephen de Búrca|Nov 14 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57598-home-again-creative-writing-workshop-with-stephen-de-burca/seamus-heaney-homeplace
-Crosskennan Lane Animal Sanctuary Open Day|Nov 14 2026|CROSSKENNAN LANE ANIMAL SANCTUARY, ANTRIM|57886-crosskennan-lane-animal-sanctuary-open-day/crosskennan-lane-animal-sanctuary
-Flowerfield Christmas Market Launch|Nov 14 2026|FLOWERFIELD ARTS CENTRE, LONDONDERRY|57784-flowerfield-christmas-market-launch/flowerfield-arts-centre
-BFTWNI - Yeast From The East|Nov 14 2026|BOUNDARY BREW HOUSE, BELFAST|57899-bftwni-yeast-from-the-east/boundary-brew-house
-Live Pro Wrestling in Belvoir with Titanic Wrestling!|Nov 14 2026|BELVOIR ACTIVITY CENTRE, BELFAST|57891-live-pro-wrestling-in-belvoir-with-titanic-wrestling/belvoir-activity-centre
-The movies come to Tannaghmore!|Nov 14 2026|TANNAGHMORE PRIMARY SCHOOL, ARMAGH|57918-the-movies-come-to-tannaghmore/tannaghmore-primary-school
-The Mating Season|Nov 14 2026|RANFURLY HOUSE, TYRONE|57885-the-mating-season/ranfurly-house
-Glory Days – Bruce Springsteen Tribute|Nov 14 2026|ROE VALLEY ARTS & CULTURAL CENTRE, LONDONDERRY|57374-glory-days-bruce-springsteen-tribute/roe-valley-arts-cultural-centre
-The Greatest 80s Show|Nov 14 2026|THE BURNAVON THEATRE, TYRONE|57071-the-greatest-80s-show/the-burnavon-theatre
-Christmas Rugby Club Speciality Market|Nov 15 2026|COLERAINE RUGBY CLUB, LONDONDERRY|57164-christmas-rugby-club-speciality-market/coleraine-rugby-club
-Live Pro Wrestling on Holywood Road with Titanic Wrestling!|Nov 15 2026|SHORTS SPORTS & RECREATIONAL CLUB, BELFAST|57892-live-pro-wrestling-on-holywood-road-with-titanic-wrestling/shorts-sports-recreational-club
-Lír Pictures and Afternature Productions present: Boa Island|Nov 15 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57599-lir-pictures-and-afternature-productions-present-boa-island/seamus-heaney-homeplace
-Boa Island Immersive Experience|Nov 16 - Nov 22 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57600-boa-island-immersive-experience/seamus-heaney-homeplace
-CHORUS! An evening with the NI Opera Chorus|Nov 16 2026|ULSTER HALL, BELFAST|57630-chorus-an-evening-with-the-ni-opera-chorus/ulster-hall
-The Simon & Garfunkel Story|Nov 16 - Nov 18 2026|THE GRAND OPERA HOUSE, BELFAST|57743-the-simon-garfunkel-story/the-grand-opera-house
-Kyron Bourke & Mateusz Hmmyeahlevysky [Blue Room Sessions]|Nov 16 2026|THE HARRISON CHAMBERS OF DISTINCTION, BELFAST|57912-kyron-bourke-mateusz-hmmyeahlevysky-blue-room-sessions/the-harrison-chambers-of-distinction
-Made in AND Pop-Up Christmas Shop|Nov 19 2026 - Jan 3 2027|NORTH DOWN MUSEUM, DOWN|57710-made-in-and-pop-up-christmas-shop/north-down-museum
-Phil Coulter – Gold and Silver Days|Nov 19 2026|THE BURNAVON THEATRE, TYRONE|57310-phil-coulter-gold-and-silver-days/the-burnavon-theatre
-The Healing Journey - Art Exhibition by Deborah Fitzsimmons and Jennifer Sharratt|Nov 20 2026 - Jan 8 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57647-the-healing-journey-art-exhibition-by-deborah-fitzsimmons-and-jennifer-sharratt/larne-museum-arts-centre
-Festive Afternoon Tea in The Cafe|Nov 20 2026|MONTALTO ESTATE, DOWN|57877-festive-afternoon-tea-in-the-cafe/montalto-estate
-'Echoes of the Northern Land' - Gallery 545 Group Exhibition|Nov 20 - Dec 20 2026|HARRISON CHAMBERS OF DISTINCTION, BELFAST|57889-echoes-of-the-northern-land-gallery-545-group-exhibition/harrison-chambers-of-distinction
-John McGahern: A Writing Life with Frank Shovlin|Nov 20 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57601-john-mcgahern-a-writing-life-with-frank-shovlin/seamus-heaney-homeplace
-Ulster-Scots Ceilidh|Nov 20 2026|RANFURLY HOUSE AND HILL OF THE O'NEILL, TYRONE|57314-ulster-scots-ceilidh/ranfurly-house-and-hill-of-the-oneill
-Christmas Pancake Art & DIY Chocolate Bar Making|Nov 21 2026|MARKETPLACE THEATRE, ARMAGH|57641-christmas-pancake-art-diy-chocolate-bar-making/marketplace-theatre
-BFTWNI - As Easy As A-B-C|Nov 21 2026|THE SPIRIT MERCHANT, DOWN|57900-bftwni-as-easy-as-a-b-c/the-spirit-merchant
-Coffee and Cats|Nov 21 2026|CROSSKENNAN LANE ANIMAL SANCTUARY, ANTRIM|57916-coffee-and-cats/crosskennan-lane-animal-sanctuary
-Thai Cooking - Vegan & Vegetarian|Nov 21 2026|MARKETPLACE THEATRE, ARMAGH|57635-thai-cooking-vegan-vegetarian/marketplace-theatre
-Spirit of Christmas - A Night of Hope|Nov 21 2026|GOOD SHEPHERD CHURCH, BELFAST|57893-spirit-of-christmas-a-night-of-hope/good-shepherd-church
-Needle felting workshop|Nov 22 2026|THE OLD CLAUDY SCHOOLHOUSE, LONDONDERRY|57906-needle-felting-workshop/the-old-claudy-schoolhouse
-Three Poets: Medbh McGuckian, Moyra Donaldson & Ruth Carr|Nov 22 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57602-three-poets-medbh-mcguckian-moyra-donaldson-ruth-carr/seamus-heaney-homeplace
-Billy Teare – The Memory Man|Nov 23 - Dec 23 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57808-billy-teare-the-memory-man/larne-museum-arts-centre
-Lecture: 'Ulster Scots Poetry of the Revolutionary Period' with Dr Jennifer Orr|Nov 23 2026|GUILDHALL, LONDONDERRY|57903-lecture-ulster-scots-poetry-of-the-revolutionary-period-with-dr-jennifer-orr/guildhall
-Calendar Girls: The Musical - Portrush Music Society|Nov 24 - Nov 28 2026|PORTRUSH TOWN HALL, ANTRIM|57793-calendar-girls-the-musical-portrush-music-society/portrush-town-hall
-Goldilocks and the Three Bears|Nov 25 2026 - Jan 1 2027|THE MAC, BELFAST|57302-goldilocks-and-the-three-bears/the-mac
-A Tale of Two Buildings: The Belfast Poor House & the Workhouse|Nov 25 2026|CLIFTON HOUSE OR VIA ZOOM, BELFAST|57820-a-tale-of-two-buildings-the-belfast-poor-house-the-workhouse/clifton-house-or-via-zoom
-'Hamely Scran': A flavour of Ulster-Scots with Paula McIntyre|Nov 25 2026|SQUARE BOX, RANFURLY HOUSE, TYRONE|57375-hamely-scran-a-flavour-of-ulster-scots-with-paula-mcintyre/square-box-ranfurly-house
-Made in AND Twilight Christmas|Nov 26 2026|NORTH DOWN MUSEUM, DOWN|57709-made-in-and-twilight-christmas/north-down-museum
-Armagh Georgian Festival|Nov 26 - Nov 29 2026|VARIOUS VENUES AROUND ARMAGH CITY CENTRE, ARMAGH|57767-armagh-georgian-festival/various-venues-around-armagh-city-centre
-Christmas Eve Can Kill You|Nov 26 2026 - Jan 3 2027|THEATRE AT THE MILL, ANTRIM|57577-christmas-eve-can-kill-you/theatre-at-the-mill
-A Magical Christmas Experience|Nov 27 - Dec 23 2026|TITANIC BELFAST, BELFAST|57727-a-magical-christmas-experience/ttianic-befast
-An Invisible Hand and Other Tales - A Book Launch by Jim Shields|Nov 27 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57902-an-invisible-hand-and-other-tales-a-book-launch-by-jim-shields/larne-museum-arts-centre
-Robert Mizzells Nashville songbook|Nov 27 2026|THE BURNAVON THEATRE, TYRONE|56696-robert-mizzells-nashville-songbook/the-burnavon-theatre
-Santa Paws|Nov 28 2026|MONTALTO ESTATE, DOWN|57875-santa-paws/montalto-estate
-Christmas at W5|Nov 28 - Dec 23 2026|W5 BELFAST, BELFAST|57907-christmas-at-w5/w5-belfast
-Christmas Theme Stitched Pots|Nov 28 2026|F.E. MCWILLIAM GALLERY, BANBRIDGE, DOWN|57884-christmas-theme-stitched-pots/fe-mcwilliam-gallery-banbridge
-Santa's Workshop at W5|Nov 28 - Dec 23 2026|W5 BELFAST, BELFAST|57908-santas-workshop-at-w5/w5-belfast
-Christmas & Santa at The Ballance House|Nov 28 2026|THE BALLANCE HOUSE, ANTRIM|57834-christmas-santa-at-the-ballance-house/the-ballance-house
-BFTWNI - The HoHoHo Tour|Nov 28 2026|BELFAST, BELFAST|57901-bftwni-the-hohoho-tour/belfast
-The Little Mermaid|Nov 28 2026 - Jan 10 2027|THE GRAND OPERA HOUSE, BELFAST|57745-the-little-mermaid/the-grand-opera-house
-Winter Wreath Workshop at Clandeboye|Nov 29 2026|CLANDEBOYE COURTYARD, DOWN|57833-winter-wreath-workshop-at-clandeboye/clandeboye-courtyard
-Ballycastle Wonderful Winter Makers Market|Nov 29 2026|MARINE HOTEL, BALLYCASTLE, ANTRIM|57778-ballycastle-wonderful-winter-makers-market/marine-hotel-ballycastle
-Liam G Kelly - A Life in Larne|Nov 30 2026|LARNE TOWN HALL, ANTRIM|57905-liam-g-kelly-a-life-in-larne/larne-town-hall
-Joe Krown [Blue Room Sessions]|Nov 30 2026|THE HARRISON CHAMBERS OF DISTINCTION, BELFAST|57913-joe-krown-blue-room-sessions/the-harrison-chambers-of-distinction
-Toddler Tuesday|Oct 6 2026 - Jun 7 2027|F.E. MCWILLIAM GALLERY, BANBRIDGE, DOWN|57750-toddler-tuesday/fe-mcwilliam-gallery-banbridge
-Disney on Ice presents Discover the Magic|Dec 3 - Dec 6 2026|THE SSE ARENA, BELFAST, BELFAST|57315-disney-on-ice-presents-discover-the-magic/the-sse-arena-belfast
-No Room at the Flat: A DLA Christmas Story|Dec 3 - Dec 31 2026|THE MAC, BELFAST|57437-no-room-at-the-flat-a-dla-christmas-story/the-mac
-Dining Home for Christmas|Dec 3 - Dec 31 2026|THE STUDIO AT THE GRAND OPERA HOUSE, BELFAST|57746-dining-home-for-christmas/the-studio-at-the-grand-opera-house
-Christmas Craft Fair|Dec 4 - Dec 5 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57649-christmas-craft-fair/larne-museum-arts-centre
-Magherafelt Speciality Christmas Market|Dec 4 2026|MARKET YARD, LONDONDERRY|57895-magherafelt-speciality-christmas-market/market-yard
-Ballymoney Country Christmas Market|Dec 4 2026|BALLYMONEY CASTLECROFT SQUARE, ANTRIM|57140-ballymoney-country-christmas-market/ballymoney-castlecroft-square
-Christmas in the Poor House (Christmas themed tour of Clifton House)|Dec 4 - Dec 19 2026|CLIFTON HOUSE, BELFAST|57909-christmas-in-the-poor-house-christmas-themed-tour-of-clifton-house/clifton-house
-Creative Peninsula Christmas Fayre|Dec 4 2026|ARDS ARTS CENTRE, DOWN|57705-creative-peninsula-christmas-fayre/ards-arts-centre
-Creative Peninsula Christmas Fayre|Dec 4 - Dec 5 2026|ARDS ARTS CENTRE, DOWN|57675-creative-peninsula-christmas-fayre/ards-arts-centre
-Christmas Party Night at Clandeboye Lodge – Manouche Boys|Dec 4 - Dec 5 2026|CLANDEBOYE LODGE, DOWN|57407-christmas-party-night-at-clandeboye-lodge-manouche-boys/clandeboye-lodge
-Christmas Celebration Concert|Dec 4 2026|THE BURNAVON THEATRE, TYRONE|57361-christmas-celebration-concert/the-burnavon-theatre
-Christmas Wreath-Making Workshop|Dec 5 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57603-christmas-wreath-making-workshop/seamus-heaney-homeplace
-Saturday opening|Dec 5 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57648-saturday-opening/larne-museum-arts-centre
-Little Makers Christmas Wreaths|Dec 5 2026|F.E. MCWILLIAM GALLERY, BANBRIDGE, DOWN|57914-little-makers-christmas-wreaths/fe-mcwilliam-gallery-banbridge
-Creative Peninsula Christmas Fayre|Dec 5 2026|ARDS ARTS CENTRE, DOWN|57704-creative-peninsula-christmas-fayre/ards-arts-centre
-All the Small Things|Dec 5 2026|SPACE THEATER, SERC, DOWN|57702-all-the-small-things/space-theater-serc
-Roe Valley Speciality Market|Dec 5 2026|LIMAVADY DRUMCEATT SQUARE, LONDONDERRY|57163-roe-valley-speciality-market/limavady-drumceatt-square
-Jack and The Beanstalk|Dec 5 2026 - Jan 2 2027|THEATRE AT THE MILL, ANTRIM|57576-jack-and-the-beanstalk/theatre-at-the-mill
-Krampusnacht: The Great Christmas Spirit Test|Dec 5 2026|THE COURTYARD THEATRE, ANTRIM|57662-krampusnacht-the-great-christmas-spirit-test/the-courtyard-theatre
-All The Small Things|Dec 5 2026|SPACE THEATER, SERC, DOWN|57706-all-the-small-things/space-theater-serc
-Christmas Party Night at Clandeboye Lodge – Peach|Dec 5 - Dec 6 2026|CLANDEBOYE LODGE, DOWN|57409-christmas-party-night-at-clandeboye-lodge-peach/clandeboye-lodge
-Ulster Orchestra On Your Doorstep at Christmas|Dec 5 2026|BANGOR ABBEY, DOWN|57707-ulster-orchestra-on-your-doorstep-at-christmas/bangor-abbey
-Carol & Jimmy's Christmas Cracker|Dec 5 2026|THE BURNAVON THEATRE, TYRONE|57824-carol-jimmys-christmas-cracker/the-burnavon-theatre
-Mr Hullabaloo's Winter Wonderland|Dec 6 2026|THE BURNAVON THEATRE, TYRONE|57448-mr-hullabaloos-winter-wonderland/the-burnavon-theatre
-Film Screening: Midwinter Break|Dec 6 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57604-film-screening-midwinter-break/seamus-heaney-homeplace
-Christmas Wreath Making|Dec 7 2026|RANFURLY HOUSE, TYRONE|57386-christmas-wreath-making/ranfurly-house
-Natural Christmas Candle Making|Dec 8 2026|RANFURLY HOUSE AND HILL OF THE O'NEILL, TYRONE|57561-natural-christmas-candle-making/ranfurly-house-and-hill-of-the-oneill
-Festive Morning Melodies with NI Opera|Dec 9 2026|ARDS ARTS CENTRE, DOWN|57708-festive-morning-melodies-with-ni-opera/ards-arts-centre
-Carols from the Poor House – Christmas Harp Concert & Historical Talk|Dec 10 2026|CLIFTON HOUSE, BELFAST|57911-carols-from-the-poor-house-christmas-harp-concert-historical-talk/clifton-house
-Information Lecture: Help and Healing on the Spiritual Path through the teaching of Bruno Groening - medically documented.|Dec 10 2026|FERMANAGH HOUSE, FERMANAGH|57904-information-lecture-help-and-healing-on-the-spiritual-path-through-the-teaching-of-bruno-groening-medically-documented/fermanagh-house
-Children's Pyjama Storytime|Dec 11 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57825-childrens-pyjama-storytime/larne-museum-arts-centre
-Christmas Party Night at Clandeboye Lodge – Just Adam|Dec 11 - Dec 12 2026|CLANDEBOYE LODGE, DOWN|57410-christmas-party-night-at-clandeboye-lodge-just-adam/clandeboye-lodge
-Santa's Christmas Grotto 2026|Dec 12 - Dec 20 2026|RANFURLY HOUSE, TYRONE|57538-santas-christmas-grotto-2026/ranfurly-house
-Christmas Party Night at Clandeboye Lodge – Just Adam|Dec 12 - Dec 13 2026|CLANDEBOYE LODGE, DOWN|57411-christmas-party-night-at-clandeboye-lodge-just-adam/clandeboye-lodge
-Christmas at the HomePlace Hearth|Dec 12 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57605-christmas-at-the-homeplace-hearth/seamus-heaney-homeplace
-Christmas Country Showtime with the Stars!|Dec 12 2026|THE BURNAVON THEATRE, TYRONE|57276-christmas-country-showtime-with-the-stars/the-burnavon-theatre
-Ballycastle Festive Speciality Fair|Dec 13 2026|MARINE HOTEL, BALLYCASTLE, ANTRIM|57779-ballycastle-festive-speciality-fair/marine-hotel-ballycastle
-Christmas Carols & Tea|Dec 13 2026|MONTALTO HOUSE, DOWN|57876-christmas-carols-tea/montalto-house
-Winter Circus by Tumble Circus|Dec 18 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57840-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Christmas Party Night at Clandeboye Lodge – Manouche Boys|Dec 18 - Dec 19 2026|CLANDEBOYE LODGE, DOWN|57412-christmas-party-night-at-clandeboye-lodge-manouche-boys/clandeboye-lodge
-Winter Circus by Tumble Circus|Dec 19 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57841-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 19 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57842-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Christmas Party Night at Clandeboye Lodge – Manouche Boys|Dec 19 - Dec 20 2026|CLANDEBOYE LODGE, DOWN|57413-christmas-party-night-at-clandeboye-lodge-manouche-boys/clandeboye-lodge
-Winter Circus by Tumble Circus|Dec 20 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57843-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Lee Hedley Band's Xmas Party|Dec 20 2026|AMERICAN BAR, BELFAST|57831-lee-hedley-bands-xmas-party/american-bar
-Kyron Bourke & Michael Mormecha [Blue Room Sessions]|Dec 21 2026|THE HARRISON CHAMBERS OF DISTINCTION, BELFAST|57827-kyron-bourke-michael-mormecha-blue-room-sessions/the-harrison-chambers-of-distinction
-Winter Circus by Tumble Circus|Dec 22 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57844-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus (Relaxed Performance)|Dec 22 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57850-winter-circus-by-tumble-circus-relaxed-performance/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 23 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57845-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 23 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57846-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 24 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57847-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 26 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57848-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 27 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57851-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 27 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57852-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 28 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57853-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 28 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57854-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 29 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57857-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 29 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57859-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Jake O'Kane - Subtle as a Sledgehammer|Dec 29 2026|THE BURNAVON THEATRE, TYRONE|57321-jake-okane-subtle-as-a-sledgehammer/the-burnavon-theatre
-Winter Circus by Tumble Circus|Dec 30 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57860-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 30 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57861-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-The Christmas Country with the Stars Show|Dec 30 2026|THE BURNAVON THEATRE, TYRONE|57129-the-christmas-country-with-the-stars-show/the-burnavon-theatre
-Winter Circus by Tumble Circus|Dec 31 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57858-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Dec 31 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57855-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Jan 1 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57862-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Jan 2 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57865-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Jan 2 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57863-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Winter Circus by Tumble Circus|Jan 3 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57856-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square
-Snow White and the Seven Dwarfs|Jan 9 2027|THE BURNAVON THEATRE, TYRONE|57882-snow-white-and-the-seven-dwarfs/the-burnavon-theatre
-MV Princess Victoria 74th Anniversary Exhibition|Jan 15 - Jan 30 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57650-mv-princess-victoria-74th-anniversary-exhibition/larne-museum-arts-centre
-Silent witnesses: stories from artefacts in the Larne Museum Collection by Marian Kelso, Heritage Officer|Jan 29 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57652-silent-witnesses-stories-from-artefacts-in-the-larne-museum-collection-by-marian-kelso-heritage-officer/larne-museum-arts-centre
-Saturday opening|Jan 30 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57651-saturday-opening/larne-museum-arts-centre
-St Brigid Cross Making Workshop|Jan 30 2027|HILL OF THE O'NEILL & RANFURLY HOUSE, TYRONE|57543-st-brigid-cross-making-workshop/hill-of-the-oneill-ranfurly-house
-Disney's Frozen: The Musical (Ballywillan Drama Group)|Jan 31 - Feb 6 2027|COLERAINE LEISURE CENTRE, LONDONDERRY|57336-disneys-frozen-the-musical-ballywillan-drama-group/coleraine-leisure-centre
-Cormac Dennis: I am|Feb 5 - Feb 27 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57809-cormac-dennis-i-am/larne-museum-arts-centre
-Twistin' the Night Away! - The Ultimate 1950s/60s Rock 'n' Roll Experience featuring The Soda Popz!|Feb 6 2027|THE BURNAVON THEATRE, TYRONE|57897-twistin-the-night-away-the-ultimate-1950s60s-rock-n-roll-experience-featuring-the-soda-popz/the-burnavon-theatre
-Heaven Can Wait – The Ultimate Meat Loaf Experience|Feb 11 2027|THE BURNAVON THEATRE, TYRONE|56949-heaven-can-wait-the-ultimate-meat-loaf-experience/the-burnavon-theatre
-The Arenacross World Tour 2027|Feb 12 - Feb 13 2027|THE O2 BELFAST, BELFAST|57671-the-arenacross-world-tour-2027/the-o2-belfast
-Paddy Power Full|Feb 12 2027|THE BURNAVON THEATRE, TYRONE|57655-paddy-power-full/the-burnavon-theatre
-Maggie's Menopause|Feb 13 2027|THE BURNAVON THEATRE, TYRONE|57148-maggies-menopause/the-burnavon-theatre
-Maggie's Menopause|Feb 16 - Feb 28 2027|THE MAC, BELFAST|57301-maggies-menopause/the-mac
-Susan Calman: Tall Tales|Feb 18 2027|MANDELA HALL, BELFAST|57744-susan-calman-tall-tales/mandela-hall
-Philomena Begley & Ray Lynam's Farewell Party|Feb 19 2027|THE BURNAVON THEATRE, TYRONE|57456-philomena-begley-ray-lynams-farewell-party/the-burnavon-theatre
-Country Girl – The Musical|Feb 20 2027|THE BURNAVON THEATRE, TYRONE|57264-country-girl-the-musical/the-burnavon-theatre
-TALON – THE BEST OF EAGLES- BUSY BEING FABULOUS TOUR|Feb 21 2027|THE BURNAVON THEATRE, TYRONE|57149-talon-the-best-of-eagles-busy-being-fabulous-tour/the-burnavon-theatre
-Natural Hay Fever Remedies Workshop|Feb 23 2027|RANFURLY HOUSE, TYRONE|57549-natural-hay-fever-remedies-workshop/ranfurly-house
-Daniel Foxx: How Lovely|Feb 25 - Feb 26 2027|THE MAC, BELFAST|57304-daniel-foxx-how-lovely/the-mac
-Brendan Quinn in Concert|Feb 26 2027|THE BURNAVON THEATRE, TYRONE|57787-brendan-quinn-in-concert/the-burnavon-theatre
-Big Love|Feb 27 2027|THE BURNAVON THEATRE, TYRONE|57070-big-love/the-burnavon-theatre
-Declan Nerney in Concert|Mar 4 2027|THE BURNAVON THEATRE, TYRONE|57792-declan-nerney-in-concert/the-burnavon-theatre
-Give My Head Peace Live.|Mar 5 2027|THE BURNAVON THEATRE, TYRONE|57656-give-my-head-peace-live/the-burnavon-theatre
-Claddagh Ring workshop|Mar 6 2027|RANFURLY HOUSE, TYRONE|57805-claddagh-ring-workshop/ranfurly-house
-Give My Head Peace Live.|Mar 6 2027|THE BURNAVON THEATRE, TYRONE|57657-give-my-head-peace-live/the-burnavon-theatre
-Larne Art Club Spring Exhibition 2027|Mar 8 - Mar 27 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57810-larne-art-club-spring-exhibition-2027/larne-museum-arts-centre
-St Patrick's Concert: Ft The Blackwater Céilí Band|Mar 12 2027|THE BURNAVON THEATRE, TYRONE|57807-st-patricks-concert-ft-the-blackwater-ceili-band/the-burnavon-theatre
-The Science of Hogwarts: Magical Forces & Enchanting Experiments|Mar 13 2027|RANFURLY HOUSE, TYRONE|57822-the-science-of-hogwarts-magical-forces-enchanting-experiments/ranfurly-house
-Paddy – The Life and Times of Paddy Armstrong|Mar 13 2027|THE BURNAVON THEATRE, TYRONE|57791-paddy-the-life-and-times-of-paddy-armstrong/the-burnavon-theatre
-CONAL GALLEN — OVER & OUT|Mar 19 2027|THE BURNAVON THEATRE, TYRONE|57813-conal-gallen-over-out/the-burnavon-theatre
-Kieran Goss and Annie Kinsella|Mar 20 2027|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57224-kieran-goss-and-annie-kinsella/seamus-heaney-homeplace
-A Night with the Country Stars|Apr 8 2027|THE BURNAVON THEATRE, TYRONE|57800-a-night-with-the-country-stars/the-burnavon-theatre
-Ulster Orchestra on Your Doorstep|Apr 16 2027|THE BURNAVON THEATRE, TYRONE|57880-ulster-orchestra-on-your-doorstep/the-burnavon-theatre
-A Night at the Opry|Apr 22 2027|THE BURNAVON THEATRE, TYRONE|57382-a-night-at-the-opry/the-burnavon-theatre
-Neil Delamere - Neil's On Wheels|Apr 29 2027|THE BURNAVON THEATRE, TYRONE|57879-neil-delamere-neils-on-wheels/the-burnavon-theatre
-The Sperrin Choir: From Nashville with Love|Apr 30 2027|THE BURNAVON THEATRE, TYRONE|57869-the-sperrin-choir-from-nashville-with-love/the-burnavon-theatre
-Nip and Tuck|May 2 2027|THE BURNAVON THEATRE, TYRONE|57799-nip-and-tuck/the-burnavon-theatre
-Paddy Raff – Sure Who'd Listen?|May 8 2027|THE BURNAVON THEATRE, TYRONE|57790-paddy-raff-sure-whod-listen/the-burnavon-theatre
-Proud Mary|May 14 2027|THE BURNAVON THEATRE, TYRONE|57627-proud-mary/the-burnavon-theatre
-The Country Soul Show|May 28 2027|THEATRE AT THE MILL, ANTRIM|57664-the-country-soul-show/theatre-at-the-mill
-Summer Country with the Stars Show|Jun 3 2027|THE BURNAVON THEATRE, TYRONE|57801-summer-country-with-the-stars-show/the-burnavon-theatre`;
+// title|dates|venue, COUNTY|slug|booking link   (whatsonni.com/events, read 5 Dec 2026; booking link is the ticket or event page each listing points to)
+const WON = `Immersive Experiences|May 1 2026 - Mar 31 2027|VARIOUS LOCATIONS, DOWN|57626-immersive-experiences/various-locations|https://www.visitardsandnorthdown.com/things-to-do/experience-ards-and-north-down/discover-immersive-experiences
+Guided Walks and Tours|May 23 2026 - Jan 1 2027|VARIOUS LOCATIONS, DOWN|57239-guided-walks-and-tours/various-locations|https://www.visitardsandnorthdown.com
+The HomePlace Book Club|Sep 6 - Dec 6 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57579-the-homeplace-book-club/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Andrew Ryan: Honest Capacity|Oct 8 2026 - Feb 6 2027|THE MAC, BELFAST|57461-andrew-ryan-honest-capacity/the-mac|https://themaclive.com/event/andrew-ryan-honest-capacity
+Art Exhibition by Trina Hobson|Nov 4 - Dec 12 2026|ARTISANN GALLERY, BELFAST|57888-art-exhibition-by-trina-hobson/artisann-gallery|https://www.artisann.org/
+A Very Victorian Crafty Christmas at the Poor House|Nov 6 - Dec 6 2026|CLIFTON HOUSE, BELFAST|57910-a-very-victorian-crafty-christmas-at-the-poor-house/clifton-house|https://cliftonbelfast.com/events/a-very-victorian-crafty-christmas-at-the-poor-house-2/
+Ralf Sander - The Perfect Storm|Nov 13 2026 - Feb 13 2027|GOLDEN THREAD GALLERY, BELFAST|57915-ralf-sander-the-perfect-storm/golden-thread-gallery|https://goldenthreadgallery.co.uk/whats-on/
+Made in AND Pop-Up Christmas Shop|Nov 19 2026 - Jan 3 2027|NORTH DOWN MUSEUM, DOWN|57710-made-in-and-pop-up-christmas-shop/north-down-museum|https://andculture.org.uk/whats-on/made-and-pop-christmas-shop-0
+The Healing Journey - Art Exhibition by Deborah Fitzsimmons and Jennifer Sharratt|Nov 20 2026 - Jan 8 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57647-the-healing-journey-art-exhibition-by-deborah-fitzsimmons-and-jennifer-sharratt/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+'Echoes of the Northern Land' - Gallery 545 Group Exhibition|Nov 20 - Dec 20 2026|HARRISON CHAMBERS OF DISTINCTION, BELFAST|57889-echoes-of-the-northern-land-gallery-545-group-exhibition/harrison-chambers-of-distinction|https://gallery545.com
+Billy Teare – "The Memory Man"|Nov 23 - Dec 23 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57808-billy-teare-the-memory-man/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Goldilocks and the Three Bears|Nov 25 2026 - Jan 1 2027|THE MAC, BELFAST|57302-goldilocks-and-the-three-bears/the-mac|https://themaclive.com/event/goldilocks-the-three-bears
+Christmas Eve Can Kill You|Nov 26 2026 - Jan 3 2027|THEATRE AT THE MILL, ANTRIM|57577-christmas-eve-can-kill-you/theatre-at-the-mill|https://theatreatthemill.com/book/?show=212601
+A Magical Christmas Experience|Nov 27 - Dec 23 2026|TITANIC BELFAST, BELFAST|57727-a-magical-christmas-experience/ttianic-befast|https://www.titanicbelfast.com/visitor-information/offers-events/a-magical-christmas-experience/
+Christmas at W5|Nov 28 - Dec 23 2026|W5 BELFAST, BELFAST|57907-christmas-at-w5/w5-belfast|https://w5online.co.uk/whats-on/christmas-at-w5-2026
+Santa's Workshop at W5|Nov 28 - Dec 23 2026|W5 BELFAST, BELFAST|57908-santas-workshop-at-w5/w5-belfast|https://w5online.co.uk/whats-on/santas-workshop
+Christmas Panto: Robin Hood|Nov 28 - Dec 20 2026|THE MARKET PLACE THEATRE AND ARTS CENTRE, ARMAGH|57940-christmas-panto-robin-hood/the-market-place-theatre-and-arts-centre|https://marketplacearmagh.ticketsolve.com/shows/873660701/events
+Festive Fayre|Nov 28 - Dec 20 2026|TITANIC BELFAST, BELFAST|57923-festive-fayre/ttianic-befast|https://www.titanicbelfast.com/visitor-information/offers-events/festive-fayre
+Winter Wonderland Escape Room at Share Discovery Village|Nov 28 - Dec 30 2026|SHARE DISCOVERY VILLAGE, FERMANAGH|57926-winter-wonderland-escape-room-at-share-discovery-village/share-discovery-village|https://www.sharevillage.org/winter-wonderland-escape-room
+The Little Mermaid|Nov 28 2026 - Jan 10 2027|THE GRAND OPERA HOUSE, BELFAST|57745-the-little-mermaid/the-grand-opera-house|https://www.goh.co.uk/whats-on/the-little-mermaid
+Festive Paint & Sip at Share Discovery Village|Nov 28 - Dec 19 2026|SHARE DISCOVERY VILLAGE, FERMANAGH|57927-festive-paint-sip-at-share-discovery-village/share-discovery-village|https://www.sharevillage.org/festive-paint-and-sip
+Christmas Cheer at Share Discovery Village|Dec 1 - Dec 23 2026|SHARE DISCOVERY VILLAGE, FERMANAGH|57929-christmas-cheer-at-share-discovery-village/share-discovery-village|https://www.sharevillage.org/christmas-cheer
+Disney on Ice presents Discover the Magic|Dec 3 - Dec 6 2026|THE SSE ARENA, BELFAST, BELFAST|57315-disney-on-ice-presents-discover-the-magic/the-sse-arena-belfast|https://ssearenabelfast.com/events/disney-on-ice-2026
+No Room at the Flat: A DLA Christmas Story|Dec 3 - Dec 31 2026|THE MAC, BELFAST|57437-no-room-at-the-flat-a-dla-christmas-story/the-mac|https://themaclive.com/event/no-room-at-the-flat
+Dining Home for Christmas|Dec 3 - Dec 31 2026|THE STUDIO AT THE GRAND OPERA HOUSE, BELFAST|57746-dining-home-for-christmas/the-studio-at-the-grand-opera-house|https://www.goh.co.uk/whats-on/dining-home-for-christmas
+Christmas Craft Fair|Dec 4 - Dec 5 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57649-christmas-craft-fair/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Christmas in the Poor House (Christmas themed tour of Clifton House)|Dec 4 - Dec 19 2026|CLIFTON HOUSE, BELFAST|57909-christmas-in-the-poor-house-christmas-themed-tour-of-clifton-house/clifton-house|https://cliftonbelfast.com/events/christmas-in-the-poor-house-christmas-themed-tour-of-clifton-house-2/
+Creative Peninsula Christmas Fayre|Dec 4 - Dec 5 2026|ARDS ARTS CENTRE, DOWN|57675-creative-peninsula-christmas-fayre/ards-arts-centre|https://andculture.org.uk/whats-on/creative-peninsula-christmas-fayre
+Santa's Corner at Share Discovery Village|Dec 4 - Dec 23 2026|SHARE DISCOVERY VILLAGE, FERMANAGH|57925-santas-corner-at-share-discovery-village/share-discovery-village|https://www.sharevillage.org/santas-corner
+Audio Stories for Tourist Sites|Mar 26 2026 - Mar 25 2027|VARIOUS, ANTRIM|57117-audio-stories-for-tourist-sites/various|https://listencausewaycoast.com/
+Weekends with Santa at Roe Valley Resort|Nov 21 - Dec 20 2026|ROE VALLEY RESORT, LONDONDERRY|58068-weekends-with-santa-at-roe-valley-resort/roe-valley-resort|http://roevalleyresort.com/weekends-with-santa-fratelli.html
+Christmas Wreath-Making Workshop|Dec 5 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57603-christmas-wreath-making-workshop/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Saturday opening|Dec 5 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57648-saturday-opening/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Little Makers Christmas Wreaths|Dec 5 2026|F.E. MCWILLIAM GALLERY, BANBRIDGE, DOWN|57914-little-makers-christmas-wreaths/fe-mcwilliam-gallery-banbridge|https://visitarmagh.com/places-to-explore/f-e-mcwilliam-gallery/whats-on/events/
+Creative Peninsula Christmas Fayre|Dec 5 2026|ARDS ARTS CENTRE, DOWN|57704-creative-peninsula-christmas-fayre/ards-arts-centre|https://andculture.org.uk/whats-on/creative-peninsula-christmas-fayre
+All the Small Things|Dec 5 2026|SPACE THEATER, SERC, DOWN|57702-all-the-small-things/space-theater-serc|https://andculture.org.uk/whats-on/all-small-things
+Roe Valley Speciality Market|Dec 5 2026|LIMAVADY DRUMCEATT SQUARE, LONDONDERRY|57163-roe-valley-speciality-market/limavady-drumceatt-square|https://www.nncg.co.uk/
+Jack and The Beanstalk|Dec 5 2026 - Jan 2 2027|THEATRE AT THE MILL, ANTRIM|57576-jack-and-the-beanstalk/theatre-at-the-mill|https://theatreatthemill.com/book/?show=210601
+The Legendary Santa Experience|Dec 5 2026|THE JUNCTION RETAIL & LEISURE PARK, ANTRIM|57928-the-legendary-santa-experience/the-junction-retail-leisure-park|https://www.tickettailor.com/events/eventtechproductionsniltd/2399701
+Weekends with Santa at Gillies, Galgorm Resort|Dec 5 - Dec 20 2026|GALGORM, ANTRIM|58070-weekends-with-santa-at-gillies-galgorm-resort/galgorm|http://galgorm.com/weekends-with-santa.html
+Lego Printed Christmas Cards Workshop|Dec 5 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|58024-lego-printed-christmas-cards-workshop/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Santa's SuperShow in Derry-Londonderry|Dec 5 2026|EVERGLADES HOTEL, LONDONDERRY|57950-santas-supershow-in-derry-londonderry/everglades-hotel|http://www.fairytalestageshow.com
+All The Small Things|Dec 5 2026|SPACE THEATER, SERC, DOWN|57706-all-the-small-things/space-theater-serc|https://andculture.org.uk/whats-on/all-small-things
+Christmas Party Night at Clandeboye Lodge - Peach|Dec 5 - Dec 6 2026|CLANDEBOYE LODGE, DOWN|57409-christmas-party-night-at-clandeboye-lodge-peach/clandeboye-lodge|https://www.clandeboyelodge.com/christmas-party-nights
+Ulster Orchestra On Your Doorstep at Christmas|Dec 5 2026|BANGOR ABBEY, DOWN|57707-ulster-orchestra-on-your-doorstep-at-christmas/bangor-abbey|https://andculture.org.uk/whats-on/ulster-orchestra-your-doorstep-christmas
+Carol & Jimmy's Christmas Cracker|Dec 5 2026|THE BURNAVON THEATRE, TYRONE|57824-carol-jimmys-christmas-cracker/the-burnavon-theatre|https://www.burnavon.com/whats-on/carol-jimmy-s-christmas-cracker/129686757
+Santa Sundays at The Rabbit Hotel|Nov 29 - Dec 20 2026|THE RABBIT HOTEL, ANTRIM|58069-santa-sundays-at-the-rabbit-hotel/the-rabbit-hotel|http://rabbithotel.com/santa-sundays-2.html
+Family Pictures: Anastasia|Dec 6 2026|QUEEN'S FILM THEATRE, BELFAST|58111-family-pictures-anastasia/queens-film-theatre|https://queensfilmtheatre.com/whats-on/Anastasia
+Santa Sundays at Castle Kitchen + Bar, Galgorm Resort|Dec 6 - Dec 20 2026|GALGORM, ANTRIM|58071-santa-sundays-at-castle-kitchen-bar-galgorm-resort/galgorm|http://galgorm.com/santa-sundays-at-castle-kitchen-bar.html
+MFC TEN – Celebrating 10 Years of MFC Sports|Dec 6 2026|AN CULTÚRLANN UÍ CHANÁIN, LONDONDERRY|57947-mfc-ten-celebrating-10-years-of-mfc-sports/an-culturlann-ui-chanain|
+Mr Hullabaloo's Winter Wonderland|Dec 6 2026|THE BURNAVON THEATRE, TYRONE|57448-mr-hullabaloos-winter-wonderland/the-burnavon-theatre|https://www.burnavon.com/whats-on/mr-hullabaloo-s-winter-wonderland/129685174
+Christmas Concert|Dec 6 2026|SEAGOE PARISH HALL, ARMAGH|58091-christmas-concert/seagoe-parish-hall|http://www.southulstersinfonia.com
+Film Screening: Midwinter Break|Dec 6 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57604-film-screening-midwinter-break/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Santa's SuperShow in Newry|Dec 6 2026|BELLINI'S NEWRY, DOWN|57951-santas-supershow-in-newry/bellinis-newry|http://www.fairytalestageshow.com
+Ballroom, Latin, Salsa, Swing and Argentine Tango Dance Class.|Sep 14 - Dec 7 2026|DEE STREET COMMUNITY CENTRE, BELFAST|56608-ballroom-latin-salsa-swing-and-argentine-tango-dance-class/dee-street-community-centre-recreation-hall-upstairs|https://www.latinquarter.uk.com
+Room to Rhyme|Nov 23 - Dec 14 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|58021-room-to-rhyme/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Christmas Wreath Making|Dec 7 2026|RANFURLY HOUSE, TYRONE|57386-christmas-wreath-making/ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+NIAAS December 2026 Lecture – Aisling O'Hare (QUB) – Stormy Weather in Space: How the Sun Affects the Earth|Dec 7 2026|BALLYCLARE HIGH SCHOOL LECTURE THEATRE, ANTRIM|58053-niaas-december-2026-lecture-aisling-ohare-qub-stormy-weather-in-space-how-the-sun-affects-the-earth/ballyclare-high-school-lecture-theatre|http://niaas.co.uk
+Natural Christmas Candle Making|Dec 8 2026|RANFURLY HOUSE AND HILL OF THE O'NEILL, TYRONE|57561-natural-christmas-candle-making/ranfurly-house-and-hill-of-the-oneill|https://www.hilloftheoneill.com/whats-on/events/
+Festive Morning Melodies with NI Opera|Dec 9 2026|ARDS ARTS CENTRE, DOWN|57708-festive-morning-melodies-with-ni-opera/ards-arts-centre|https://andculture.org.uk/whats-on/festive-morning-melodies-ni-opera
+BFTWNI - Ale By Rail|Dec 9 2026|THE CENTRAL BAR, ANTRIM|58092-bftwni-ale-by-rail/the-central-bar|https://beerfromthewood.com/events.html
+Ballroom, Latin, Salsa, Swing and Argentine Tango Dance Class|Sep 17 - Dec 10 2026|SHORTS RECREATIONAL CLUB, BELFAST|56609-ballroom-latin-salsa-swing-and-argentine-tango-dance-class/shorts-recreational-club|https://www.latinquarter.uk.com
+Christmas in the Courtyard|Dec 10 - Dec 11 2026|BELFAST ACTIVITY CENTRE, BELFAST|58093-christmas-in-the-courtyard/belfast-activity-centre|https://www.belfastactivitycentre.com/active-learning/https-www-belfastactivitycentre-com-our-charity-christmas-event/
+Carols from the Poor House – Christmas Harp Concert & Historical Talk|Dec 10 2026|CLIFTON HOUSE, BELFAST|57911-carols-from-the-poor-house-christmas-harp-concert-historical-talk/clifton-house|https://cliftonbelfast.com/events/carols-from-the-poor-house-christmas-harp-concert-historical-talk/
+Information Lecture: Help and Healing on the Spiritual Path through the teaching of Bruno Groening|Dec 10 2026|FERMANAGH HOUSE, FERMANAGH|57904-information-lecture-help-and-healing-on-the-spiritual-path-through-the-teaching-of-bruno-groening-medically-documented/fermanagh-house|https://linktr.ee/bgf_circle_of_friends_EN
+Royal Hillsborough Christmas Market|Dec 11 - Dec 12 2026|THE DARK WALK AT HILLSBOROUGH FORT, DOWN|58064-royal-hillsborough-set-to-sparkle-as-two-day-christmas-market-returns/the-dark-walk-at-hillsborough-fort|http://www.visitlisburncastlereagh.com/christmas
+Children's Pyjama Storytime|Dec 11 2026|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57825-childrens-pyjama-storytime/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Christmas Party Night at Clandeboye Lodge - Just Adam|Dec 11 - Dec 12 2026|CLANDEBOYE LODGE, DOWN|57410-christmas-party-night-at-clandeboye-lodge-just-adam/clandeboye-lodge|https://www.clandeboyelodge.com/christmas-party-nights
+Christmas Gingerbread Trail|Dec 12 - Dec 23 2026|MONTALTO ESTATE, DOWN|58096-christmas-gingerbread-trail/montalto-estate|https://montaltoestate.ticketsolve.com/ticketbooth/shows/873692819/events/129725591
+Santa's Christmas Grotto 2026|Dec 12 - Dec 20 2026|RANFURLY HOUSE, TYRONE|57538-santas-christmas-grotto-2026/ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+Christmas Cats and Coffee|Dec 12 2026|CROSSKENNAN LANE ANIMAL SANCTUARY, ANTRIM|58066-christmas-cats-and-coffee/crosskennan-lane-animal-sanctuary|https://crosskennanlane.co.uk
+Christmas Holly Wreath Workshop|Dec 12 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|58025-christmas-holly-wreath-workshop/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Christmas Party Night at Clandeboye Lodge - Just Adam|Dec 12 - Dec 13 2026|CLANDEBOYE LODGE, DOWN|57411-christmas-party-night-at-clandeboye-lodge-just-adam/clandeboye-lodge|https://www.clandeboyelodge.com/christmas-party-nights
+Blues Christmas - The Boogie Monsters - Abbey Lane Theatre|Dec 12 2026|ABBEY LANE THEATRE, ARMAGH|57948-blues-christmas-the-boogie-monsters-abbey-lane-theatre/abbey-lane-theatre|https://www.skiddle.com/whats-on/Belfast/Abbey-Lane-Theatre/The-Boogie-Monsters---Blues-Christmas-2026---Abbey-Lane-Theatre/43160175/
+Christmas at the HomePlace Hearth|Dec 12 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57605-christmas-at-the-homeplace-hearth/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Christmas Country Showtime with the Stars!|Dec 12 2026|THE BURNAVON THEATRE, TYRONE|57276-christmas-country-showtime-with-the-stars/the-burnavon-theatre|https://www.burnavon.com/whats-on/christmas-country-showtime-with-the-stars!/129681376
+Ballycastle Festive Speciality Fair|Dec 13 2026|MARINE HOTEL, BALLYCASTLE, ANTRIM|57779-ballycastle-festive-speciality-fair/marine-hotel-ballycastle|https://www.nncg.co.uk/
+Christmas Carols & Tea|Dec 13 2026|MONTALTO HOUSE, DOWN|57876-christmas-carols-tea/montalto-house|https://montaltoestate.ticketsolve.com/ticketbooth/shows/873677717
+Liam Ó Maonlaí [Blue Room Sessions]|Dec 14 2026|THE HARRISON CHAMBERS OF DISTINCTION, BELFAST|57953-liam-o-maonlai-blue-room-sessions/the-harrison-chambers-of-distinction|https://www.ticketsource.com/booking/select/pkmgzvzmmjbd
+What Do You Need to Feel Better?|Dec 16 2026|AGÁPĒ CENTRE, BELFAST|57933-what-do-you-need-to-feel-better/agape-centre|https://www.eventbrite.co.uk/e/what-do-you-need-to-feel-better-tickets-2004720668485
+A Vintage Christmas Concert|Dec 16 2026|MOVILLA PRESBYTERIAN CHURCH, DOWN|58075-a-vintage-christmas-concert/movilla-presbyterian-church|https://avintagechristmasards.eventbrite.co.uk
+Cantilena at Christmas|Dec 16 2026|THE MARKET PLACE THEATRE AND ARTS CENTRE, ARMAGH|57941-cantilena-at-christmas/the-market-place-theatre-and-arts-centre|https://marketplacearmagh.ticketsolve.com/shows/873665505/events
+Christmas Concert with Laganvale Metal Technology Brass Band & Abbots Cross Primary School Choir|Dec 17 2026|NEWTOWNABBEY METHODIST MISSION, ANTRIM|57954-christmas-concert-with-laganvale-metal-technology-brass-band-abbots-cross-primary-school-choir/newtownabbey-methodist-mission|
+Sperrin Choir Sings Christmas|Dec 17 2026|THE BURNAVON THEATRE, TYRONE|58097-sperrin-choir-sings-christmas/the-burnavon-theatre|https://www.burnavon.com/whats-on/sperrin-choir-sings-christmas/129682574
+Winter Circus by Tumble Circus|Dec 18 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57840-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Portview Christmas Market|Dec 18 - Dec 20 2026|BANANA BLOCK, BELFAST|58067-portview-christmas-market/banana-block|
+Christmas Party Night at Clandeboye Lodge - Manouche Boys|Dec 18 - Dec 19 2026|CLANDEBOYE LODGE, DOWN|57412-christmas-party-night-at-clandeboye-lodge-manouche-boys/clandeboye-lodge|https://www.clandeboyelodge.com/christmas-party-nights
+Sperrin Choir Sings Christmas|Dec 18 2026|THE BURNAVON THEATRE, TYRONE|58098-sperrin-choir-sings-christmas/the-burnavon-theatre|https://www.burnavon.com/whats-on/sperrin-choir-sings-christmas/129682575
+Winter Solstice in the Woods|Dec 19 2026|SLIEVE GULLION FOREST PARK, ARMAGH|58110-winter-solstice-in-the-woods/slieve-gullion-forest-park|https://xhale.biz/retreats/winter-solstice-mini-retreat/
+Christmas Crackers Workshop|Dec 19 2026|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|58026-christmas-crackers-workshop/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Winter Circus by Tumble Circus|Dec 19 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57841-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Santa's SuperShow in Belfast|Dec 19 2026|STRANMILLIS THEATRE, BELFAST|57952-santas-supershow-in-belfast/stranmillis-theatre|http://www.fairytalestageshow.com
+Winter Circus by Tumble Circus|Dec 19 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57842-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Christmas Party Night at Clandeboye Lodge - Manouche Boys|Dec 19 - Dec 20 2026|CLANDEBOYE LODGE, DOWN|57413-christmas-party-night-at-clandeboye-lodge-manouche-boys/clandeboye-lodge|https://www.clandeboyelodge.com/christmas-party-nights
+Winter Circus by Tumble Circus|Dec 20 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57843-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Solstice Mindfulness Morning|Dec 21 2026|NAVAN CENTRE & FORT, ARMAGH|58089-winter-solstice-mindfulness-morning/navan-centre-fort|http://www.navancentre.com
+Kyron Bourke & Michael Mormecha [Blue Room Sessions]|Dec 21 2026|THE HARRISON CHAMBERS OF DISTINCTION, BELFAST|57827-kyron-bourke-michael-mormecha-blue-room-sessions/the-harrison-chambers-of-distinction|https://www.ticketsource.com/monday-club-events
+Winter Circus by Tumble Circus|Dec 22 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57844-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus (Relaxed Performance)|Dec 22 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57850-winter-circus-by-tumble-circus-relaxed-performance/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Ryan McMullan|Dec 22 2026|THE MARKET PLACE THEATRE AND ARTS CENTRE, ARMAGH|57943-ryan-mcmullan/the-market-place-theatre-and-arts-centre|https://marketplacearmagh.ticketsolve.com/shows/873667544/events
+Winter Circus by Tumble Circus|Dec 23 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57845-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 23 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57846-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Ryan McMullan|Dec 23 2026|MARKET PLACE THEATRE ARMAGH, ARMAGH|57956-ryan-mcmullan/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667544/events
+Winter Circus by Tumble Circus|Dec 24 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57847-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 26 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57848-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 27 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57851-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 27 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57852-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 28 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57853-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 28 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57854-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+The Legend Of Luke Kelly! - Dubliner|Dec 28 2026|MARKET PLACE THEATRE ARMAGH, ARMAGH|57957-the-legend-of-luke-kelly-dubliner/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665506/events
+Winter Circus by Tumble Circus|Dec 29 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57857-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 29 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57859-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+30 Years of the Spice Girls!|Dec 29 2026|EUROPA HOTEL, BELFAST|57931-30-years-of-the-spice-girls/europa-hotel|https://www.ticketsource.com/johnny-hero/t-ldvdpol
+Christmas Country Showtime with the Stars|Dec 29 2026|MARKET PLACE THEATRE ARMAGH, ARMAGH|57958-christmas-country-showtime-with-the-stars/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665508/events
+Jake O'Kane - Subtle as a Sledgehammer|Dec 29 2026|THE BURNAVON THEATRE, TYRONE|57321-jake-okane-subtle-as-a-sledgehammer/the-burnavon-theatre|https://www.burnavon.com/whats-on/jake-o-kane-subtle-as-a-sledgehammer/129685657
+Winter Circus by Tumble Circus|Dec 30 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57860-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 30 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57861-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+The Christmas Country with the Stars Show|Dec 30 2026|THE BURNAVON THEATRE, TYRONE|57129-the-christmas-country-with-the-stars-show/the-burnavon-theatre|https://www.burnavon.com/whats-on/the-christmas-country-with-the-stars/129673112
+Glamslam Back to the Europa!|Dec 30 2026|EUROPA HOTEL, BELFAST|57919-glamslam-back-to-the-europa/europa-hotel|https://www.ticketsource.com/johnny-hero/t-xdypdgn
+Neil Delamere: Neil's on Wheels|Dec 30 2026|MARKET PLACE THEATRE ARMAGH, ARMAGH|57959-neil-delamere-neils-on-wheels/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665509/events
+Winter Circus by Tumble Circus|Dec 31 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57858-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Dec 31 2026|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57855-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Jan 1 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57862-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Jan 2 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57865-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Winter Circus by Tumble Circus|Jan 2 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57863-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Neil Delamere: Neil's on Wheels|Jan 2 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57960-neil-delamere-neils-on-wheels/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665509/events
+Stormont Hotel, Belfast Wedding Show|Jan 3 2027|STORMONT HOTEL, BELFAST|58099-stormont-hotel-belfast-wedding-show/stormont-hotel|http://www.perfectblissweddingevents.com
+Winter Circus by Tumble Circus|Jan 3 2027|TUMBLE CIRCUS BIG TOP, WRITERS' SQUARE, BELFAST|57856-winter-circus-by-tumble-circus/tumble-circus-big-top-writers-square|https://wegottickets.com/JossersBigTop
+Neil Delamere: Neil's on Wheels|Jan 3 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57961-neil-delamere-neils-on-wheels/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665509/events
+Toddler Tuesday|Oct 6 2026 - Jun 7 2027|F.E. MCWILLIAM GALLERY, BANBRIDGE, DOWN|57750-toddler-tuesday/fe-mcwilliam-gallery-banbridge|https://visitarmagh.com/places-to-explore/f-e-mcwilliam-gallery/whats-on/events/
+Jake O'Kane - Subtle as a Sledgehammer|Jan 16 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57967-jake-okane-subtle-as-a-sledgehammer/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665015/events
+Corick House Hotel & Spa Wedding Show|Jan 17 2027|CORICK HOUSE HOTEL AND SPA, TYRONE|58101-corick-house-hotel-spa-wedding-show/corick-house-hotel-and-spa|http://www.perfectblissweddingevents.com
+Toby Shaer, Archie Moss & Jack Warnock|Jan 21 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57969-toby-shaer-archie-moss-jack-warnock/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668351/events
+David James and Friends|Jan 21 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57968-david-james-and-friends/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667431/events
+Paddy Raff - Sure Who'd Listen?|Jan 22 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57970-paddy-raff-sure-whod-listen/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667719/events
+The Greatest 80s Show|Jan 23 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57971-the-greatest-80s-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667480/events
+The Special Consensus|Jan 23 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57972-the-special-consensus/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668352/events
+Belfray Country Hotel Wedding Show|Jan 24 2027|BELFRAY COUNTRY HOTEL, LONDONDERRY|58102-belfray-country-hotel/belfray-country-hotel|http://www.perfectblissweddingevents.com
+Film Screening: Denial|Jan 27 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57973-film-screening-denial/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668353/events
+Spring Farm Machinery Show|Jan 27 - Jan 28 2027|EIKON EXHIBITION CENTRE, ANTRIM|57988-spring-farm-machinery-show/eikon-exhibition-centre|https://www.ajspromotions.com/balmoralsfm
+Jack Warnock, Toby Shaer & Archie Moss In Concert|Jan 28 2027|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|58027-jack-warnock-toby-shaer-archie-moss-in-concert/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+The Galway Boy - Mike Denver|Jan 28 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57974-the-galway-boy-mike-denver/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667266/events
+Silent Witnesses: Stories from Artefacts in the Larne Museum Collection|Jan 29 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57652-silent-witnesses-stories-from-artefacts-in-the-larne-museum-collection-by-marian-kelso-heritage-officer/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Deirdre O'Kane - All The Rage|Jan 29 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57975-deirdre-okane-all-the-rage/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873662833/events
+Saturday opening|Jan 30 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57651-saturday-opening/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+St Brigid Cross Making Workshop|Jan 30 2027|HILL OF THE O'NEILL & RANFURLY HOUSE, TYRONE|57543-st-brigid-cross-making-workshop/hill-of-the-oneill-ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+Cahal Masterson: Stillness & Structure|Jan 30 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57977-cahal-masterson-stillness-structure/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668354/events
+Rock Rising|Jan 30 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57976-rock-rising/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873663123/events
+Belfast Castle Wedding Show|Jan 31 2027|BELFAST CASTLE, BELFAST|58103-belfast-castle-wedding-show/belfast-castle|http://www.perfectblissweddingevents.com
+Disney's Frozen: The Musical (Ballywillan Drama Group)|Jan 31 - Feb 6 2027|COLERAINE LEISURE CENTRE, LONDONDERRY|57336-disneys-frozen-the-musical-ballywillan-drama-group/coleraine-leisure-centre|http://www.ballywillan.com
+Dementia Friendly Film Screening: The Seven Year Itch|Feb 4 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57978-dementia-friendly-film-screening-the-seven-year-itch/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668355/events
+Cormac Dennis: I am|Feb 5 - Feb 27 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57809-cormac-dennis-i-am/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Conal Gallen: Over & Out|Feb 5 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57979-conal-gallen-over-out/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668356/events
+Twistin' the Night Away! - The Ultimate 1950s/60s Rock 'n' Roll Experience|Feb 6 2027|THE BURNAVON THEATRE, TYRONE|57897-twistin-the-night-away-the-ultimate-1950s60s-rock-n-roll-experience-featuring-the-soda-popz/the-burnavon-theatre|https://www.burnavon.com/whats-on/twistin-the-night-away!-the-ultimate-1950s-60s-rock-n-roll-experience-featuring-the-soda-popz!/129689325
+Crumlin Road Gaol Wedding Show|Feb 7 2027|CRUMLIN ROAD GAOL, BELFAST|58104-crumlin-road-gaol/crumlin-road-gaol|http://www.perfectblissweddingevents.com
+Poetry In Practice: A Professional Development Day For English Teachers|Feb 8 2027|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|58028-poetry-in-practice-a-professional-development-day-for-english-teachers/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Montalto House Guided Tour|Feb 10 2027|MONTALTO HOUSE, DOWN|58095-montalto-house-guided-tour/montalto-house|https://montaltoestate.ticketsolve.com/ticketbooth/shows/873595003
+Heaven Can Wait – The Ultimate Meat Loaf Experience|Feb 11 2027|THE BURNAVON THEATRE, TYRONE|56949-heaven-can-wait-the-ultimate-meat-loaf-experience/the-burnavon-theatre|https://www.burnavon.com/whats-on/heaven-can-wait-the-ultimate-meat-loaf-experience/129668147
+The Arenacross World Tour 2027|Feb 12 - Feb 13 2027|THE O2 BELFAST, BELFAST|57671-the-arenacross-world-tour-2027/the-o2-belfast|https://theo2belfast.com/events/arenacross-world-tour-2027
+Paddy Power Full|Feb 12 2027|THE BURNAVON THEATRE, TYRONE|57655-paddy-power-full/the-burnavon-theatre|https://www.burnavon.com/whats-on/paddy-power-full/129696078
+Maggie's Menopause|Feb 13 2027|THE BURNAVON THEATRE, TYRONE|57148-maggies-menopause/the-burnavon-theatre|https://www.burnavon.com/whats-on/maggie-s-menopause/129675744
+Maggie's Menopause|Feb 16 - Feb 28 2027|THE MAC, BELFAST|57301-maggies-menopause/the-mac|https://themaclive.com/event/maggies-menopause
+Patrick Feeney's Voice of Hope Concert|Feb 17 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57980-patrick-feeneys-voice-of-hope-concert/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666903/events
+Lodge Hotel, Coleraine Wedding Show|Feb 18 2027|THE LODGE HOTEL, COLERAINE, LONDONDERRY|58105-lodge-hotel-coleraine-wedding-show/the-lodge-hotel-coleraine|http://www.perfectblissweddingevents.com
+Susan Calman: Tall Tales|Feb 18 2027|MANDELA HALL, BELFAST|57744-susan-calman-tall-tales/mandela-hall|https://www.mandelahall.com/events/susan-calman
+Talon - The Best of the Eagles|Feb 18 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57981-talon-the-best-of-the-eagles/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873664996/events
+Celine - My Heart Will Go On|Feb 19 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57982-celine-my-heart-will-go-on/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665130/events
+Philomena Begley & Ray Lynam's Farewell Party|Feb 19 2027|THE BURNAVON THEATRE, TYRONE|57456-philomena-begley-ray-lynams-farewell-party/the-burnavon-theatre|https://www.burnavon.com/whats-on/philomena-begley-ray-lynam-s-farewell-party/129690314
+Meadhbh Walsh|Feb 20 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57983-meadhbh-walsh/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667267/events
+Country Girl – The Musical|Feb 20 2027|THE BURNAVON THEATRE, TYRONE|57264-country-girl-the-musical/the-burnavon-theatre|https://www.burnavon.com/whats-on/country-girl-the-musical/129681553
+Talon – The Best of Eagles: Busy Being Fabulous Tour|Feb 21 2027|THE BURNAVON THEATRE, TYRONE|57149-talon-the-best-of-eagles-busy-being-fabulous-tour/the-burnavon-theatre|https://www.burnavon.com/whats-on/talon-the-best-of-eagles-busy-being-fabulous-tour/129675807
+Natural Hay Fever Remedies Workshop|Feb 23 2027|RANFURLY HOUSE, TYRONE|57549-natural-hay-fever-remedies-workshop/ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+Philomena Begley & Ray Lynam's Farewell Party|Feb 24 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57984-philomena-begley-ray-lynams-farewell-party/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665387/events
+Adam Kay - Undoctored|Feb 25 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57985-adam-kay-undoctored/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667096/events
+Daniel Foxx: How Lovely|Feb 25 - Feb 26 2027|THE MAC, BELFAST|57304-daniel-foxx-how-lovely/the-mac|https://themaclive.com/event/daniel-foxx-how-lovely
+Thank You For The Musicals 2|Feb 26 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57986-thank-you-for-the-musicals-2/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668357/events
+Brendan Quinn in Concert|Feb 26 2027|THE BURNAVON THEATRE, TYRONE|57787-brendan-quinn-in-concert/the-burnavon-theatre|https://www.burnavon.com/whats-on/brendan-quinn-in-concert/129689324
+Wedding Journal Show|Feb 27 - Feb 28 2027|EIKON EXHIBITION CENTRE, ANTRIM|57989-wedding-journal-show/eikon-exhibition-centre|https://show.weddingjournalonline.com/
+Heaven Can Wait: The Meat Loaf Concert Experience|Feb 27 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57987-heaven-can-wait-the-meat-loaf-concert-experience/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873661545/events
+Big Love|Feb 27 2027|THE BURNAVON THEATRE, TYRONE|57070-big-love/the-burnavon-theatre|https://www.burnavon.com/whats-on/big-love/129669386
+Waterfoot Hotel Wedding Show|Feb 28 2027|WATERFOOT HOTEL, LONDONDERRY|58106-waterfoot-hotel/waterfoot-hotel|http://www.perfectblissweddingevents.com
+Creedence Clearwater Review: Bad Moon Rising|Feb 28 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57991-creedence-clearwater-review-bad-moon-rising/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667911/events
+Kyla Cobbler: Not My Lemons|Mar 4 2027|THE O2 BELFAST, BELFAST|57935-kyla-cobbler-not-my-lemons/the-o2-belfast|https://theo2belfast.com/events/kyla-cobbler-not-my-lemons
+Declan Nerney in Concert|Mar 4 2027|THE BURNAVON THEATRE, TYRONE|57792-declan-nerney-in-concert/the-burnavon-theatre|https://www.burnavon.com/whats-on/declan-nerney-in-concert/129700042
+Murdering Sherlock|Mar 4 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57993-murdering-sherlock/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668358/events
+Emma Doran - Emmaculate|Mar 4 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57992-emma-doran-emmaculate/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873663324/events
+The Piano Man: Elton John & Billy Joel: A Live Celebration|Mar 5 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57994-the-piano-man-elton-john-billy-joel-a-live-celebration/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668272/events
+Give My Head Peace Live|Mar 5 2027|THE BURNAVON THEATRE, TYRONE|57656-give-my-head-peace-live/the-burnavon-theatre|https://www.burnavon.com/whats-on/give-my-head-peace-live/129696092
+Claddagh Ring Workshop|Mar 6 2027|RANFURLY HOUSE, TYRONE|57805-claddagh-ring-workshop/ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+The Whistlin' Donkeys|Mar 6 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57995-the-whistlin-donkeys/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668360/events
+Give My Head Peace Live|Mar 6 2027|THE BURNAVON THEATRE, TYRONE|57657-give-my-head-peace-live/the-burnavon-theatre|https://www.burnavon.com/whats-on/give-my-head-peace-live/129696093
+The Dumb Waiter|Mar 6 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57996-the-dumb-waiter/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668359/events
+Larne Art Club Spring Exhibition 2027|Mar 8 - Mar 27 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57810-larne-art-club-spring-exhibition-2027/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+Nathan Carter: Doin' Alright|Mar 9 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57997-nathan-carter-doin-alright/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668361/events
+Hear Here|Mar 10 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57998-hear-here/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668362/events
+St Patrick's Concert ft The Blackwater Céilí Band|Mar 12 2027|THE BURNAVON THEATRE, TYRONE|57807-st-patricks-concert-ft-the-blackwater-ceili-band/the-burnavon-theatre|https://www.burnavon.com/whats-on/st-patrick-s-concert-ft-the-blackwater-ceili-band/129713750
+The Carpenters Experience|Mar 12 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58000-the-carpenters-experience/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668379/events
+Kieran Goss and Annie Kinsella: The Song Your Heart is Singing|Mar 12 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57999-kieran-goss-and-annie-kinsella-the-song-your-heart-is-singing/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873663419/events
+Dunadry Hotel & Gardens Wedding Show|Mar 13 2027|DUNADRY HOTEL & GARDENS, ANTRIM|58107-dunadry-hotel-gardens/dunadry-hotel-gardens|http://www.perfectblissweddingevents.com
+The Science of Hogwarts: Magical Forces & Enchanting Experiments|Mar 13 2027|RANFURLY HOUSE, TYRONE|57822-the-science-of-hogwarts-magical-forces-enchanting-experiments/ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+Give My Head Peace|Mar 13 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58001-give-my-head-peace/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665208/events
+Kris, Glen, Hank & Willie: A Night Of Classic Country Music With The Boondocks|Mar 13 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58003-kris-glen-hank-willie-a-night-of-classic-country-music-with-the-boondocks/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668380/events
+Paddy – The Life and Times of Paddy Armstrong|Mar 13 2027|THE BURNAVON THEATRE, TYRONE|57791-paddy-the-life-and-times-of-paddy-armstrong/the-burnavon-theatre|https://www.burnavon.com/whats-on/paddy-the-life-and-times-of-paddy-armstrong/129709540
+Give My Head Peace|Mar 14 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58002-give-my-head-peace/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665208/events
+St Patrick's Day Celebrations|Mar 17 2027|HILL OF THE O'NEILL & RANFURLY HOUSE, TYRONE|58090-st-patricks-day-celebrations/hill-of-the-oneill-ranfurly-house|https://www.hilloftheoneill.com/whats-on/events/
+Conal Gallen — Over & Out|Mar 19 2027|THE BURNAVON THEATRE, TYRONE|57813-conal-gallen-over-out/the-burnavon-theatre|https://www.burnavon.com/whats-on/conal-gallen-over-and-out/129715705
+Jason Byrne - 30 Years Byrning|Mar 19 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58004-jason-byrne-30-years-byrning/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666859/events
+Kieran Goss and Annie Kinsella|Mar 20 2027|SEAMUS HEANEY HOMEPLACE, LONDONDERRY|57224-kieran-goss-and-annie-kinsella/seamus-heaney-homeplace|http://www.seamusheaneyhome.com
+Malone House Wedding Show|Mar 21 2027|MALONE HOUSE, BELFAST|58108-malone-house/malone-house|http://www.perfectblissweddingevents.com
+Derek Ryan Live in Concert|Mar 21 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58005-derek-ryan-live-in-concert/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666772/events
+Imelda May - Raised on Songs & Stories: The Lock In|Mar 22 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58006-imelda-may-raised-on-songs-stories-the-lock-in/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668295/events
+Jimmy Buckley's Variety Show|Mar 25 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58007-jimmy-buckleys-variety-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873663034/events
+King Lear|Mar 25 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58008-king-lear/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668387/events
+Legally Blonde The Musical|Mar 31 - Apr 3 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58009-legally-blonde-the-musical/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668388/events
+The Secret Elephant by Stephen Lee|Apr 3 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58010-the-secret-elephant-by-stephen-lee/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668391/events
+Out in the Country|Apr 3 2027|THE BURNAVON THEATRE, TYRONE|58079-out-in-the-country/the-burnavon-theatre|https://www.burnavon.com/whats-on
+Back to the Future Enchantment Under the Sea Dance!|Apr 3 - Apr 4 2027|THE LODGE HOTEL, LONDONDERRY|58076-back-to-the-future-enchantment-under-the-sea-dance/the-lodge-hotel|https://enchantmentunderseadance.eventbrite.co.uk
+Neil Delamere: Neil's on Wheels|Apr 4 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58011-neil-delamere-neils-on-wheels/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668392/events
+Dementia Friendly Film Screening: Sabrina|Apr 8 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58013-dementia-friendly-film-screening-sabrina/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668393/events
+The Sound of Music|Apr 8 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58012-the-sound-of-music/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668402/events
+A Night with the Country Stars|Apr 8 2027|THE BURNAVON THEATRE, TYRONE|57800-a-night-with-the-country-stars/the-burnavon-theatre|https://www.burnavon.com/whats-on/a-night-with-the-country-stars/129692306
+The Sound of Music|Apr 9 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58015-the-sound-of-music/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668402/events
+The Sound of Music|Apr 10 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58016-the-sound-of-music/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668402/events
+The Sound of Music|Apr 10 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58017-the-sound-of-music/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668402/events
+A Night at the Opry|Apr 14 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58014-a-night-at-the-opry/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665129/events
+Ulster Orchestra On Your Doorstep|Apr 15 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58018-ulster-orchestra-on-your-doorstep/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668491/events
+Jarlath Regan - Craic Pot|Apr 16 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58029-jarlath-regan-craic-pot/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873664972/events
+Ulster Orchestra on Your Doorstep|Apr 16 2027|THE BURNAVON THEATRE, TYRONE|57880-ulster-orchestra-on-your-doorstep/the-burnavon-theatre|https://www.burnavon.com/whats-on/ulster-orchestra-on-your-doorstep/129716798
+SPR!NGSTEEN!|Apr 17 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58020-sprngsteen/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665067/events
+Edenmore House Wedding Show|Apr 18 2027|EDENMORE HOUSE, BELFAST|58109-edenmore-house-wedding-show/edenmore-house|http://www.perfectblissweddingevents.com
+Calendar Girls - The Musical|Apr 21 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58031-calendar-girls-the-musical/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668207/events
+Calendar Girls - The Musical|Apr 22 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58032-calendar-girls-the-musical/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668207/events
+A Night at the Opry|Apr 22 2027|THE BURNAVON THEATRE, TYRONE|58085-a-night-at-the-opry/the-burnavon-theatre|https://www.burnavon.com/whats-on/a-night-at-the-opry/129687636
+General Medical Emergency Ward 10|Apr 22 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58036-general-medical-emergency-ward-10/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668415/events
+Calendar Girls - The Musical|Apr 23 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58033-calendar-girls-the-musical/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668207/events
+Calendar Girls - The Musical|Apr 24 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58034-calendar-girls-the-musical/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668207/events
+Calendar Girls - The Musical|Apr 24 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58035-calendar-girls-the-musical/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668207/events
+The Whistlin' Donkeys – Theatre Tour 2027|Apr 24 2027|THE BURNAVON THEATRE, TYRONE|58078-the-whistlin-donkeys-theatre-tour-2027/the-burnavon-theatre|https://www.burnavon.com/whats-on
+Teddy's Seaside Holiday|Apr 27 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58030-teddys-seaside-holiday/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668413/events
+Dr Jekyll & Mr Hyde|Apr 28 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58037-dr-jekyll-mr-hyde/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668416/events
+Neil Delamere - Neil's On Wheels|Apr 29 2027|THE BURNAVON THEATRE, TYRONE|57879-neil-delamere-neils-on-wheels/the-burnavon-theatre|https://www.burnavon.com/whats-on/neil-delamere-neil-s-on-wheels/129713756
+A Hamely Scottish Gathering|Apr 30 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58038-a-hamely-scottish-gathering/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668417/events
+The Sperrin Choir: From Nashville with Love|Apr 30 2027|THE BURNAVON THEATRE, TYRONE|57869-the-sperrin-choir-from-nashville-with-love/the-burnavon-theatre|https://www.burnavon.com/whats-on/the-sperrin-choir-from-nashville-with-love/129716179
+Foster & Allen - Golden Greats Tour|May 1 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58039-foster-allen-golden-greats-tour/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665210/events
+Nip and Tuck|May 2 2027|THE BURNAVON THEATRE, TYRONE|57799-nip-and-tuck/the-burnavon-theatre|https://www.burnavon.com/whats-on/nip-and-tuck/129710023
+Murder For Two|May 7 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58041-murder-for-two/market-place-theatre|https://marketplacearmagh.ticketsolve.com/shows/873668418/events
+Declan Nerney|May 7 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58040-declan-nerney/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668419/events
+Paddy Raff – Sure Who'd Listen?|May 8 2027|THE BURNAVON THEATRE, TYRONE|57790-paddy-raff-sure-whod-listen/the-burnavon-theatre|https://www.burnavon.com/whats-on/paddy-raff-sure-who-d-listen/129709899
+Proud Mary|May 8 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58042-proud-mary/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666835/events
+Proud Mary|May 14 2027|THE BURNAVON THEATRE, TYRONE|57627-proud-mary/the-burnavon-theatre|https://www.burnavon.com/whats-on/proud-mary/129697484
+Radio Blah Blah|May 14 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58043-radio-blah-blah/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668420/events
+The Highwaymen Reincarnated|May 15 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58044-the-highwaymen-reincarnated/market-place-theatre-ni|https://marketplacearmagh.ticketsolve.com/shows/873668421/events
+Dementia Friendly Film Screening: The Lavender Hill Mob|May 20 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58046-dementia-friendly-film-screening-the-lavender-hill-mob/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668422/events
+The Summer Country Show|May 20 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58045-the-summer-country-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666736/events
+The Stray Gaiters|May 21 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58047-the-stray-gaiters/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668423/events
+Icons of the 70s|May 27 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58048-icons-on-the-70s/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666737/events
+The Country Soul Show|May 28 2027|THEATRE AT THE MILL, ANTRIM|57664-the-country-soul-show/theatre-at-the-mill|https://theatreatthemill.com/book/?show=225801
+Chris Kent - That's All I Need Now!|May 28 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58049-chris-kent-thats-all-i-need-now/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873663373/events
+Rory's Stories - The Good Ol' Days|May 29 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58050-rorys-stories-the-good-ol-days/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667875/events
+Sean Hegarty - Guess Who?|May 29 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58051-sean-hegarty-guess-who/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667898/events
+Eric & Ern|Jun 1 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58052-eric-ern/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666207/events
+Summer Country with the Stars Show|Jun 3 2027|THE BURNAVON THEATRE, TYRONE|57801-summer-country-with-the-stars-show/the-burnavon-theatre|https://www.burnavon.com/whats-on/summer-country-with-the-stars-show/129706758
+Let It Be - The Music of the Beatles|Jun 4 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58054-let-it-be-the-music-of-the-beatles/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666360/events
+Brian Kennedy - A Better Man Tour|Jun 10 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58055-brian-kennedy-a-better-man-tour/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667432/events
+Nashville Live|Jun 18 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58056-nashville-live/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667902/events
+Encore! From Stage to Screen|Jun 19 2027|THE BURNAVON THEATRE, TYRONE|58086-encore-from-stage-to-screen/the-burnavon-theatre|https://www.burnavon.com/whats-on
+Encore! From Stage to Screen|Jun 19 2027|THE BURNAVON THEATRE, TYRONE|58087-encore-from-stage-to-screen/the-burnavon-theatre|https://www.burnavon.com/whats-on
+Ed Byrne - No Dramas|Jun 24 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58057-ed-byrne-no-dramas/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665138/events
+Ed Byrne: No Dramas|Jun 26 2027|MILLENNIUM FORUM, LONDONDERRY|58083-ed-byrne-no-dramas/millennium-forum|https://millenniumforum.co.uk/whats-on/ed-byrne-no-dramas
+Ed Byrne: No Dramas|Jun 27 2027|ULSTER HALL, BELFAST|58084-ed-byrne-no-dramas/ulster-hall|https://www.ulsterhall.co.uk/what-s-on/ed-byrne-no-dramas/
+Paul Young - Songs and Stories Tour|Jul 5 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58058-paul-young-songs-and-stories-tour/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873666337/events
+The Dinosaur That Pooped - The Rock Show|Aug 18 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58059-the-dinosaur-that-pooped-the-rock-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667733/events
+The Dinosaur That Pooped - The Rock Show|Aug 18 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58060-the-dinosaur-that-pooped-the-rock-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873667733/events
+The TIM is Right|Sep 25 2027|THE BURNAVON THEATRE, TYRONE|58080-the-tim-is-right/the-burnavon-theatre|https://www.burnavon.com/whats-on
+An Evening with Dana - The Original Derry Girl|Sep 30 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58061-an-evening-with-dana-the-original-derry-girl/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668263/events
+Beautiful Day: One Night Of U2|Oct 8 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58062-beautiful-day-one-night-of-u2/marketplace-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668398/events
+John Barrowman's 60th Birthday Bash|Oct 30 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|58063-john-barrowmans-60th-birthday-bash/marketplace-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873669028/events
+Paddy McDonnell - Paddy Power Full|Jan 7 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57962-paddy-mcdonnell-paddy-power-full/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873665363/events
+Short Stuff|Jan 8 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57963-short-stuff/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668350/events
+The Yacht Rock Show|Jan 9 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57964-the-yatch-rock-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668094/events
+Snow White and the Seven Dwarfs|Jan 9 2027|THE BURNAVON THEATRE, TYRONE|57882-snow-white-and-the-seven-dwarfs/the-burnavon-theatre|https://www.burnavon.com/whats-on/snow-white-and-the-seven-dwarfs/129694459
+Ebrington Hotel, Derry Wedding Show|Jan 10 2027|EBRINGTON HOTEL, LONDONDERRY|58100-ebrington-hotel-derry/ebrington-hotel|http://www.perfectblissweddingevents.com
+NT Live Screening: Hay Fever|Jan 14 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57965-nt-live-screening-hay-fever/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873668191/events
+MV Princess Victoria 74th Anniversary Exhibition|Jan 15 - Jan 30 2027|LARNE MUSEUM & ARTS CENTRE, ANTRIM|57650-mv-princess-victoria-74th-anniversary-exhibition/larne-museum-arts-centre|https://www.shapedbyseaandstone.com/
+The Stars of Country Show|Jan 15 2027|MARKET PLACE THEATRE ARMAGH, ARMAGH|57966-the-stars-of-country-show/market-place-theatre-armagh|https://marketplacearmagh.ticketsolve.com/shows/873664432/events
+Titanic Belfast Quiet Sessions|Jan 16 - Mar 21 2027|TITANIC BELFAST, BELFAST|57942-titanic-belfast-quiet-sessions/ttianic-befast|https://www.titanicbelfast.com/visitor-information/offers-events/quiet-sessions
+Afternoon Tea & Tour in Montalto House|Jan 16 2027|MONTALTO HOUSE, DOWN|58094-afternoon-tea-tour-in-montalto-house/montalto-house|https://montaltoestate.ticketsolve.com/ticketbooth/shows/873642106
+`;
 
 // Open-Meteo forecast snapshot 2026-11-07
 const WX = {"belfast":{"2026-11-07":[55,10.8,100],"2026-11-08":[3,11.2,0],"2026-11-09":[3,10.9,2],"2026-11-10":[61,9.6,61],"2026-11-11":[61,10,61],"2026-11-12":[53,9.2,20],"2026-11-13":[51,10,6],"2026-11-14":[3,7.2,3],"2026-11-15":[51,9.8,33],"2026-11-16":[80,10.6,53],"2026-11-17":[51,6.9,53],"2026-11-18":[2,5.3,39],"2026-11-19":[45,6.1,37],"2026-11-20":[45,4.5,29],"2026-11-21":[45,3.5,35]},"derry":{"2026-11-07":[61,9.5,100],"2026-11-08":[51,10,2],"2026-11-09":[3,10.6,0],"2026-11-10":[61,8.5,49],"2026-11-11":[51,9.8,41],"2026-11-12":[3,9,10],"2026-11-13":[3,8.4,18],"2026-11-14":[3,8.2,10],"2026-11-15":[53,9.1,38],"2026-11-16":[55,10.3,55],"2026-11-17":[53,7,51],"2026-11-18":[51,6.4,51],"2026-11-19":[3,4.7,39],"2026-11-20":[45,2,40],"2026-11-21":[45,3.9,39]},"causeway":{"2026-11-07":[61,9.6,100],"2026-11-08":[3,10.8,2],"2026-11-09":[3,10.2,0],"2026-11-10":[61,8.8,50],"2026-11-11":[51,10.1,51],"2026-11-12":[3,9.4,17],"2026-11-13":[3,8.8,24],"2026-11-14":[51,8.5,9],"2026-11-15":[51,9.3,36],"2026-11-16":[55,11,55],"2026-11-17":[53,8.2,55],"2026-11-18":[51,6.4,41],"2026-11-19":[3,6.7,39],"2026-11-20":[45,5.9,32],"2026-11-21":[45,3.2,37]},"antrim":{"2026-11-07":[53,8.1,100],"2026-11-08":[3,9,2],"2026-11-09":[3,8.5,2],"2026-11-10":[61,6.9,61],"2026-11-11":[53,8,63],"2026-11-12":[53,7.5,18],"2026-11-13":[51,7.1,12],"2026-11-14":[51,6.1,4],"2026-11-15":[53,8.1,35],"2026-11-16":[80,9.3,60],"2026-11-17":[51,5.3,61],"2026-11-18":[1,3.9,45],"2026-11-19":[3,4.6,37],"2026-11-20":[45,4,29],"2026-11-21":[45,1,32]},"down":{"2026-11-07":[53,9.9,100],"2026-11-08":[3,10.8,0],"2026-11-09":[53,10.4,2],"2026-11-10":[53,9.1,63],"2026-11-11":[55,9.9,64],"2026-11-12":[61,9,22],"2026-11-13":[51,8.9,4],"2026-11-14":[51,7.7,3],"2026-11-15":[55,10.3,32],"2026-11-16":[80,11.1,50],"2026-11-17":[3,6.8,50],"2026-11-18":[2,5.7,37],"2026-11-19":[45,5.3,35],"2026-11-20":[45,3.6,29],"2026-11-21":[45,6.1,35]},"armagh":{"2026-11-07":[53,9.6,82],"2026-11-08":[3,10.5,0],"2026-11-09":[3,11,5],"2026-11-10":[55,9.2,61],"2026-11-11":[53,10.2,57],"2026-11-12":[3,8.8,22],"2026-11-13":[3,9.4,8],"2026-11-14":[3,6.4,3],"2026-11-15":[53,9.5,35],"2026-11-16":[80,10.5,51],"2026-11-17":[51,6.6,51],"2026-11-18":[0,5.8,35],"2026-11-19":[45,4.8,35],"2026-11-20":[45,2.2,33],"2026-11-21":[45,2.1,33]},"tyrone":{"2026-11-07":[53,8.5,99],"2026-11-08":[3,8.6,0],"2026-11-09":[3,8.8,1],"2026-11-10":[55,7.3,56],"2026-11-11":[53,8.5,57],"2026-11-12":[3,7.4,13],"2026-11-13":[51,7.5,10],"2026-11-14":[3,6,3],"2026-11-15":[53,8,36],"2026-11-16":[80,9,53],"2026-11-17":[51,5.4,53],"2026-11-18":[1,4.5,37],"2026-11-19":[3,4.4,37],"2026-11-20":[3,4,35],"2026-11-21":[45,2.6,33]},"fermanagh":{"2026-11-07":[51,9.3,92],"2026-11-08":[45,9.7,0],"2026-11-09":[45,10.8,5],"2026-11-10":[55,9.1,67],"2026-11-11":[53,10.1,57],"2026-11-12":[3,8.5,14],"2026-11-13":[3,9.4,6],"2026-11-14":[3,6.5,9],"2026-11-15":[53,9.1,41],"2026-11-16":[53,10.2,53],"2026-11-17":[51,6.9,49],"2026-11-18":[3,5.8,47],"2026-11-19":[3,5,39],"2026-11-20":[45,3.1,49],"2026-11-21":[45,2.8,41]}};
@@ -1703,3 +1800,7 @@ const PICKS = {};
 
 // Ticketmaster affiliate link. Leave empty, or paste the deep-link format from your affiliate dashboard with {url} where the event link goes.
 const TM_AFFILIATE = '';
+
+// Skiddle affiliate link. Leave empty, or paste what your Skiddle affiliate dashboard gives you:
+// either a link format with {url} where the event link goes, or the tag to add to links (for example ?sktag=12345).
+const SK_AFFILIATE = '';

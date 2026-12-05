@@ -10,6 +10,7 @@
 | `netlify/functions/tm-events.mjs` | Live Ticketmaster listings, refreshed hourly. |
 | `netlify/functions/skiddle-events.mjs` | Live Skiddle listings, once you add a key. |
 | `netlify/functions/admin-submissions.mjs`, `approved-events.mjs` | The approval step for submitted events. |
+| `netlify/functions/click.mjs`, `admin-clicks.mjs` | Counts taps on ticket and listing links, and the report on the admin page. |
 | `package.json` | Tells Netlify to install the storage library the approval step uses. |
 | `_headers` | Caching rules. |
 | `manifest.webmanifest`, icons | Let people add the app to their phone's home screen. |
@@ -46,6 +47,16 @@ Redeploy after adding them.
 
 If you join Ticketmaster's affiliate programme, find the line `const TM_AFFILIATE = '';` near the end of the data file and paste the deep-link format from your affiliate dashboard, with `{url}` where the event link goes. Ticketmaster links in the app will then go through it.
 
+## Skiddle affiliate links (optional)
+
+Once you've joined Skiddle's affiliate programme, find `const SK_AFFILIATE = '';` near the end of the data file and paste what your affiliate dashboard gives you: either a link format with `{url}` where the event link goes, or the tag to add to links (for example `?sktag=12345`). Every Skiddle link in the app will then carry it.
+
+## Link tags and click counts
+
+Every link to a venue or ticket seller gets `utm_source=whatsthecraic` added when someone taps it, so venues see in their own analytics that the visit came from you. Ticketmaster and Skiddle links use your affiliate links instead, once those are set.
+
+Each tap is also counted (website, event and month only, nothing about the person). See the totals at the bottom of `/admin.html` after signing in with your `ADMIN_KEY`. Use them when you pitch featured listings or referral deals to venues.
+
 ## Keeping the listings fresh
 
-Ticketmaster and Skiddle update themselves. The Discover NI and whatsonni.com listings are a snapshot inside the data file: the weekly scheduled task refreshes the version inside Claude, and to bring the hosted site up to date, ask Claude to rebuild these files and redeploy.
+Ticketmaster and Skiddle update themselves. The Discover NI and whatsonni.com listings (with each whatsonni event's booking link) are a snapshot inside the data file: the weekly scheduled task refreshes the version inside Claude, and to bring the hosted site up to date, ask Claude to rebuild these files and redeploy.

@@ -259,7 +259,7 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
     <button class="more" id="more" hidden>Show more events</button>
   </main>
 </div>
-<footer class="wrap">Listings from discovernorthernireland.com/whats-on, whatsonni.com and <a href="https://www.ticketmaster.co.uk" target="_blank" rel="noopener">Ticketmaster</a>. Ticket links go to Ticketmaster or the seller. Always check times and availability with the organiser before you travel. Event photos marked Ticketmaster are supplied by Ticketmaster; all other pictures are illustrations. Listings refreshed 7 November 2026. Weather from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.<span id="skCredit" hidden> Some listings from <a href="https://www.skiddle.com" target="_blank" rel="noopener">Skiddle</a>.</span> <span id="privWrap" hidden><a href="privacy.html">Privacy</a>. </span><span id="submitWrap" hidden><br><b>Running an event?</b> <button class="reset" id="submitBtn">Add it to What's the Craic</button></span></footer>
+<footer class="wrap">Listings from discovernorthernireland.com/whats-on, whatsonni.com and <a href="https://www.ticketmaster.co.uk" target="_blank" rel="noopener">Ticketmaster</a>. Ticket links go to Ticketmaster, the venue or the seller. Always check times and availability with the organiser before you travel. Event photos marked Ticketmaster are supplied by Ticketmaster; all other pictures are illustrations. Listings refreshed 5 December 2026 (whatsonni.com) and 7 November 2026 (Discover NI). Weather from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.<span id="skCredit" hidden> Some listings from <a href="https://www.skiddle.com" target="_blank" rel="noopener">Skiddle</a>.</span> <span id="privWrap" hidden><a href="privacy.html">Privacy</a>. </span><span id="submitWrap" hidden><br><b>Running an event?</b> <button class="reset" id="submitBtn">Add it to What's the Craic</button></span></footer>
 
 <dialog id="dlg"></dialog>
 <dialog id="subDlg">
@@ -284,7 +284,7 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
   </form>
 </dialog>
 
-<script src="data.c8f536380c.js"></script>
+<script src="data.fcbcaea564.js"></script>
 <script>
 window.__craicBoot=function(){
 const WIN_START=new Date(2026,10,7), WIN_END=new Date(2027,11,31);
@@ -342,6 +342,23 @@ const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[
 const compact=s=>norm(s).replace(/ /g,'');
 const TM_AFF=(typeof TM_AFFILIATE!=='undefined'&&TM_AFFILIATE)||'';
 const withAff=u=>TM_AFF&&/ticketmaster\./i.test(u)?TM_AFF.replace('{url}',encodeURIComponent(u)):u;
+/* Outbound links: Skiddle affiliate, and a tag on everything else so venues see visitors came from What's the Craic */
+const SK_AFF=(typeof SK_AFFILIATE!=='undefined'&&SK_AFFILIATE)||'';
+const affPrefix=t=>t&&t.includes('{url}')?t.split('{url}')[0]:'';
+const NO_TAG=/(^|\.)(google\.[a-z.]+|goo\.gl|wa\.me|whatsapp\.com|translink\.co\.uk|open-meteo\.com|apple\.com)$/i;
+function outbound(u){
+  let x;try{x=new URL(u,location.href)}catch(err){return u}
+  if(!/^https?:$/.test(x.protocol)||x.host===location.host||NO_TAG.test(x.hostname)) return u;
+  if([affPrefix(TM_AFF),affPrefix(SK_AFF)].some(p=>p&&u.startsWith(p))) return u;
+  if(/(^|\.)ticketmaster\./i.test(x.hostname)&&TM_AFF) return withAff(u);
+  if(/(^|\.)skiddle\.com$/i.test(x.hostname)&&SK_AFF){
+    if(SK_AFF.includes('{url}')) return SK_AFF.replace('{url}',encodeURIComponent(u));
+    const q=SK_AFF.replace(/^[?&]/,'').split('=');if(q.length===2){x.searchParams.set(q[0],q[1]);return x.href}
+  }
+  [...x.searchParams.keys()].filter(k=>/^utm_/i.test(k)).forEach(k=>x.searchParams.delete(k));
+  x.searchParams.set('utm_source','whatsthecraic');x.searchParams.set('utm_medium','referral');x.searchParams.set('utm_campaign','listings');
+  return x.href;
+}
 function tmUrl(l){return withAff(tmUrl0(l))}
 function tmUrl0(l){
   if(l.startsWith('ie:')) return 'https://www.ticketmaster.ie/event/'+l.slice(3);
@@ -388,7 +405,7 @@ const titleCase=s=>s.toLowerCase().replace(/(^|[\s(&.'-])([a-z])/g,(m,a,b)=>a+b.
 const pdUS=(s,yDefault)=>{const m=s.trim().match(/(\w{3}) (\d{1,2})(?: (\d{4}))?/);return new Date(+(m[3]||yDefault),MON[m[1]],+m[2])};
 const wonGroups=new Map();
 WON.trim().split('\n').filter(Boolean).forEach(line=>{
-  const [title,dates,venueRaw,slug]=line.split('|');
+  const [title,dates,venueRaw,slug,bookRaw]=line.split('|');const book=/^https?:\/\//.test(bookRaw||'')?bookRaw.trim():'';
   const parts=dates.split(' - ');const yE=parts[parts.length-1].match(/\d{4}/)[0];
   let a=pdUS(parts[0],yE),b=parts[1]?pdUS(parts[1],yE):a;if(a>b)a=new Date(a.getFullYear()-1,a.getMonth(),a.getDate());
   const vp=venueRaw.split(',').map(x=>x.trim());const county=vp.pop();const venueU=vp.join(', ');
@@ -403,9 +420,9 @@ WON.trim().split('\n').filter(Boolean).forEach(line=>{
     if(ct.startsWith(ce)||ce.startsWith(ct)) return Math.min(ce.length,ct.length)>=6;
     return ce.length>=8&&ct.length>=8&&(ct.includes(ce)||ce.includes(ct)||ce.slice(0,12)===ct.slice(0,12));
   });
-  if(match){match.won=true;if(!match.wonUrl)match.wonUrl=url;if(!match.venue&&venue)match.venue=venue;return;}
+  if(match){match.won=true;if(!match.wonUrl)match.wonUrl=url;if(!match.book&&book)match.book=book;if(!match.venue&&venue)match.venue=venue;return;}
   const key=norm(title)+'|'+venueU;
-  if(!wonGroups.has(key)) wonGroups.set(key,{id:'w'+slug.split('-')[0],title,town,venue,start:a,end:b,desc:'',info:'',wonUrl:url,shows:[],dates:[],dni:false,tm:false,won:true,area});
+  if(!wonGroups.has(key)) wonGroups.set(key,{id:'w'+slug.split('-')[0],title,town,venue,start:a,end:b,desc:'',info:'',wonUrl:url,book,shows:[],dates:[],dni:false,tm:false,won:true,area});
   const g=wonGroups.get(key);if(a<g.start)g.start=a;if(b>g.end)g.end=b;if(+a===+b)g.dates.push(+a);
 });
 wonGroups.forEach(g=>events.push(g));
@@ -429,7 +446,7 @@ const nearArea=(la,lo)=>{if(!la||!lo)return null;const C={belfast:[54.597,-5.93]
     const addDays=e=>{for(let t=+e.start;t<=+e.end;t+=DAY)days.add(t)};
     list.forEach(e=>{addDays(e);if(e===keep)return;drop.add(e);
       keep.dni=keep.dni||e.dni;keep.tm=keep.tm||e.tm;keep.won=keep.won||e.won;keep.sk=keep.sk||e.sk;keep.local=keep.local||e.local;
-      if(!keep.info&&e.info)keep.info=e.info;if(!keep.wonUrl&&e.wonUrl)keep.wonUrl=e.wonUrl;if(!keep.img&&e.img)keep.img=e.img;
+      if(!keep.info&&e.info)keep.info=e.info;if(!keep.wonUrl&&e.wonUrl)keep.wonUrl=e.wonUrl;if(!keep.book&&e.book)keep.book=e.book;if(!keep.img&&e.img)keep.img=e.img;
       if(!keep.desc&&e.desc)keep.desc=e.desc;if(!keep.venue&&e.venue)keep.venue=e.venue;keep.hint=(keep.hint||'')+' '+(e.hint||'');
       const seen=new Set(keep.shows.map(x=>+x.date+'|'+x.time+'|'+x.venue));e.shows.forEach(x=>{const k=+x.date+'|'+x.time+'|'+x.venue;if(!seen.has(k)){seen.add(k);keep.shows.push(x)}});
       if(e.start<keep.start)keep.start=e.start;if(e.end>keep.end)keep.end=e.end});
@@ -1014,11 +1031,11 @@ const pad=n=>String(n).padStart(2,'0');
 const stamp=(d,t)=>`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}`+(t?`T${pad(d.getHours())}${pad(d.getMinutes())}00`:'');
 function gcalUrl(e){const s=firstSlot(e);const end=s.timed?s.end:new Date(+s.end+DAY);
   const where=[s.venue,e.town==='Northern Ireland'?'':e.town.replace('Derry/Londonderry','Derry~Londonderry')].filter(Boolean).join(', ');
-  const link=(e.shows[0]||{}).url||e.info||e.wonUrl||'';
+  const link=(e.shows[0]||{}).url||e.book||e.info||e.wonUrl||'';
   return 'https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:e.title,dates:stamp(s.start,s.timed)+'/'+stamp(end,s.timed),ctz:'Europe/London',location:where,details:(e.desc?e.desc+'\n\n':'')+link}).toString().replace(/&/g,'&amp;')}
 function downloadIcs(input,remind){const list=Array.isArray(input)?input:[input];const escI=t=>String(t).replace(/[\\;,]/g,m=>'\\'+m).replace(/\n/g,'\\n');
   const vevents=list.map(e=>{const s=firstSlot(e);const end=s.timed?s.end:new Date(+s.end+DAY);const tz=s.timed?';TZID=Europe/London':';VALUE=DATE';
-  return ['BEGIN:VEVENT','UID:'+e.id+'@craiccalendar','DTSTAMP:'+stamp(new Date(),true)+'Z','DTSTART'+tz+':'+stamp(s.start,s.timed),'DTEND'+tz+':'+stamp(end,s.timed),'SUMMARY:'+escI(e.title),'LOCATION:'+escI([s.venue,e.town].filter(Boolean).join(', ')),'DESCRIPTION:'+escI((e.desc||'')+' '+(((e.shows[0]||{}).url)||e.info||e.wonUrl||'')),...(remind?['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+escI(e.title)+' tomorrow','TRIGGER:-P1D','END:VALARM']:[]),'END:VEVENT'].join('\r\n')});
+  return ['BEGIN:VEVENT','UID:'+e.id+'@craiccalendar','DTSTAMP:'+stamp(new Date(),true)+'Z','DTSTART'+tz+':'+stamp(s.start,s.timed),'DTEND'+tz+':'+stamp(end,s.timed),'SUMMARY:'+escI(e.title),'LOCATION:'+escI([s.venue,e.town].filter(Boolean).join(', ')),'DESCRIPTION:'+escI((e.desc||'')+' '+(((e.shows[0]||{}).url)||e.book||e.info||e.wonUrl||'')),...(remind?['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+escI(e.title)+' tomorrow','TRIGGER:-P1D','END:VALARM']:[]),'END:VEVENT'].join('\r\n')});
   const e=list[0];
   const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Whats the Craic//EN',...vevents,'END:VCALENDAR'].join('\r\n');
   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'}));a.download=(list.length>1?'craic-calendar-plan':e.title.replace(/[^a-z0-9]+/gi,'-').slice(0,60))+'.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
@@ -1062,6 +1079,18 @@ const QUICK=[
   ['ny','New Year',()=>[new Date(2026,11,28),new Date(2027,0,3)]]
 ];
 $('quick').innerHTML=QUICK.map(([k,l])=>`<button class="chip" data-q="${k}" aria-pressed="false">${l}</button>`).join('');
+/* tag outbound links as they're pressed, and count ticket/listing clicks on the hosted site */
+const decorate=a=>{const h=a.getAttribute('href')||'';if(!/^https?:/i.test(h))return null;const f=outbound(h);if(f!==h)a.setAttribute('href',f);return h};
+document.addEventListener('pointerdown',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a)decorate(a)},true);
+document.addEventListener('contextmenu',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a)decorate(a)},true);
+const countClick=e=>{const a=e.target.closest&&e.target.closest('a[href]');if(!a)return;const orig=decorate(a);if(!orig)return;
+  let x;try{x=new URL(orig)}catch(err){return}if(x.host===location.host||NO_TAG.test(x.hostname))return;
+  if(IN_ARTIFACT||location.protocol!=='https:'||!navigator.sendBeacon)return;
+  const holder=a.closest('[data-id]')||a.closest('dialog,.dlg-body');const idEl=holder&&(holder.dataset.id?holder:holder.querySelector('[data-save]'));
+  const id=idEl?(idEl.dataset.id||idEl.dataset.save):'';const ev=id&&events.find(z=>String(z.id)===String(id));
+  try{navigator.sendBeacon('/api/click',JSON.stringify({h:x.hostname,k:a.classList.contains('tix')?'tix':'info',t:ev?ev.title:''}))}catch(err){}};
+document.addEventListener('click',countClick,true);
+document.addEventListener('auxclick',e=>{if(e.button===1)countClick(e)},true);
 $('quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const [k,,fn]=QUICK.find(x=>x[0]===b.dataset.q);const [a,z]=fn();setRange(a,z,k)});
 monthEl.addEventListener('change',()=>{
   const v=monthEl.value;if(v==='custom')return;
@@ -1218,7 +1247,7 @@ function card(e,d){
       <div class="place">${esc([sh[0]?.venue||e.venue,e.town==='Northern Ireland'?'':e.town.replace('Derry/Londonderry','Derry~Londonderry')].filter(Boolean).join(', '))}</div>
       ${e.desc?`<p class="desc">${esc(e.desc)}</p>`:''}
       <div class="links">
-        ${tix?`<a class="btn tix" href="${tix.url}" target="_blank" rel="noopener">Tickets</a>`:''}
+        ${tix?`<a class="btn tix" href="${tix.url}" target="_blank" rel="noopener">Tickets</a>`:e.book?`<a class="btn tix" href="${esc(e.book)}" target="_blank" rel="noopener">Tickets</a>`:''}
         ${e.info?`<a class="btn" href="${e.info}" target="_blank" rel="noopener">Details</a>`:e.wonUrl?`<a class="btn" href="${e.wonUrl}" target="_blank" rel="noopener">Details</a>`:''}
         ${nSrc(e)>1?`<span class="src">On ${nSrc(e)} sites</span>`:''}
       </div>
@@ -1309,7 +1338,7 @@ const VENUE_TIPS=[
 function venueTip(e){const v=[e.venue,...e.shows.map(x=>x.venue),e.title].join(' ');const t=VENUE_TIPS.find(([re])=>re.test(v));return t?t[1]:''}
 function mapsUrl(e,mode){const q=[e.venue&&!/various/i.test(e.venue)?e.venue:'',e.town==='Northern Ireland'?'':e.town.replace('Derry/Londonderry','Derry'),'Northern Ireland'].filter(Boolean).join(', ');return 'https://www.google.com/maps/dir/?api=1&amp;destination='+encodeURIComponent(q)+(mode?'&amp;travelmode='+mode:'')}
 function waText(e){const s=firstSlot(e);const when=fmt(s.start,{weekday:'long',day:'numeric',month:'long'})+(s.timed?' at '+pad(s.start.getHours())+':'+pad(s.start.getMinutes()):'');
-  const link=IN_ARTIFACT?((e.shows[0]||{}).url||e.info||e.wonUrl||''):location.href.split('#')[0]+'#e'+e.id;
+  const link=IN_ARTIFACT?((e.shows[0]||{}).url||e.book||e.info||e.wonUrl||''):location.href.split('#')[0]+'#e'+e.id;
   return `Fancy this? ${e.title}, ${when}, ${[s.venue,e.town.replace('Derry/Londonderry','Derry~Londonderry')].filter(Boolean).join(', ')}. ${link}`}
 function nearbySameNight(e){const s=firstSlot(e);const d=day0(s.start);
   return events.filter(x=>x.id!==e.id&&x.town===e.town&&!x.long&&!x.badge&&(x.shows.some(y=>+y.date===+d&&(!y.time||y.time>='17:00'))||(!x.shows.length&&x.start<=d&&x.end>=d&&(x.cat==='Music'||x.cat==='Comedy'||x.cat==='Theatre & arts')))).slice(0,4)}
@@ -1330,6 +1359,7 @@ function openDlg(id){
     ${e.desc?`<p style="margin:0">${esc(e.desc)}</p>`:`<p style="margin:0;color:var(--muted)">Listed on ${[e.tm&&'Ticketmaster',e.won&&'whatsonni.com'].filter(Boolean).join(' and ')}. Open the listing for the full description.</p>`}
     ${rows?`<div class="shows-wrap"><table class="shows">${rows}</table></div>`:''}
     <div class="links">
+      ${e.book&&!e.shows.length?`<a class="btn tix" href="${esc(e.book)}" target="_blank" rel="noopener">🎟 Tickets &amp; booking</a>`:''}
       ${e.info?`<a class="btn" href="${e.info}" target="_blank" rel="noopener">Discover NI listing</a>`:''}
       ${e.wonUrl?`<a class="btn" href="${e.wonUrl}" target="_blank" rel="noopener">whatsonni.com listing</a>`:''}
       <button class="btn" data-save="${e.id}" aria-pressed="${saved.has(e.id)}">${saved.has(e.id)?'★ Saved':'☆ Save to my plan'}</button>
