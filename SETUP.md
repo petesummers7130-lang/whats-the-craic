@@ -59,4 +59,4 @@ Each tap is also counted (website, event and month only, nothing about the perso
 
 ## Keeping the listings fresh
 
-Ticketmaster and Skiddle update themselves. The Discover NI and whatsonni.com listings (with each whatsonni event's booking link) are a snapshot inside the data file: the weekly scheduled task refreshes the version inside Claude, and to bring the hosted site up to date, ask Claude to rebuild these files and redeploy.
+Ticketmaster and Skiddle update themselves. Discover Northern Ireland listings are no longer used: Tourism NI declined permission on 17 Nov 2026, so do not scrape or re-add them. The whatsonni.com listings (with each whatsonni event's booking link) are a snapshot inside the data file: the weekly scheduled task refreshes the version inside Claude, and to bring the hosted site up to date, ask Claude to rebuild these files and redeploy.

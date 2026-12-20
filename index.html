@@ -259,11 +259,11 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
     <button class="more" id="more" hidden>Show more events</button>
   </main>
 </div>
-<footer class="wrap">Listings from discovernorthernireland.com/whats-on, whatsonni.com and <a href="https://www.ticketmaster.co.uk" target="_blank" rel="noopener">Ticketmaster</a>. Ticket links go to Ticketmaster, the venue or the seller. Always check times and availability with the organiser before you travel. Event photos marked Ticketmaster are supplied by Ticketmaster; all other pictures are illustrations. Listings refreshed 5 December 2026 (whatsonni.com) and 7 November 2026 (Discover NI). Weather from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.<span id="skCredit" hidden> Some listings from <a href="https://www.skiddle.com" target="_blank" rel="noopener">Skiddle</a>.</span> <span id="privWrap" hidden><a href="privacy.html">Privacy</a>. </span><span id="submitWrap" hidden><br><b>Running an event?</b> <button class="reset" id="submitBtn">Add it to What's the Craic</button></span></footer>
+<footer class="wrap">Listings from whatsonni.com and <a href="https://www.ticketmaster.co.uk" target="_blank" rel="noopener">Ticketmaster</a>. Ticket links go to Ticketmaster, the venue or the seller. Always check times and availability with the organiser before you travel. Event photos marked Ticketmaster are supplied by Ticketmaster; all other pictures are illustrations. whatsonni.com listings refreshed 5 December 2026. Weather from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.<span id="skCredit" hidden> Some listings from <a href="https://www.skiddle.com" target="_blank" rel="noopener">Skiddle</a>.</span> <span id="privWrap" hidden><a href='/privacy'>Privacy</a>. </span><span id="submitWrap" hidden><br><b>Running an event?</b> <button class="reset" id="submitBtn">Add it to What's the Craic</button></span></footer>
 
 <dialog id="dlg"></dialog>
 <dialog id="subDlg">
-  <form name="submit-event" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="subForm" class="dlg-body">
+  <form class='dlg-body' id='subForm' method='POST' name='submit-event'>
     <button type="button" class="close" aria-label="Close" data-subclose style="position:absolute">×</button>
     <h2>Add your event</h2>
     <p class="place" style="margin:0">Running a gig, quiz, trad session, market or fundraiser? Send the details and it'll be checked before it goes live.</p>
@@ -284,7 +284,7 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
   </form>
 </dialog>
 
-<script src="data.fcbcaea564.js"></script>
+<script src="data.87eabf2c43.js"></script>
 <script>
 window.__craicBoot=function(){
 const WIN_START=new Date(2026,10,7), WIN_END=new Date(2027,11,31);
@@ -367,13 +367,6 @@ function tmUrl0(l){
   return l;
 }
 const events=[];const seen=new Set();
-DNI.trim().split('\n').filter(Boolean).forEach(line=>{
-  const p=line.split('|');const slug=p.pop(),desc=p.pop(),dates=p.pop(),town=p.pop(),title=p.join(' | ');
-  const id=(slug.match(/(\d+)\/?$/)||[,slug])[1];
-  if(seen.has(id)) return; seen.add(id);
-  const parts=dates.split(' - ');let a=pdate(parts[0]),b=parts[1]?pdate(parts[1]):a;if(b<a)[a,b]=[b,a];
-  events.push({id:'d'+id,title,town,venue:'',start:a,end:b,desc,hint:DNI_HINT[id]||'',info:'https://discovernorthernireland.com/event/'+slug,shows:[],dni:true,tm:false,area:areaOf(town)});
-});
 const tmGroups=new Map();
 (window.TM_LIVE||TM).trim().split('\n').filter(Boolean).forEach(line=>{
   const [title,city,venue,dt,link,tmGenre='',img='',price='',status='']=line.split('|');
@@ -1065,7 +1058,7 @@ const fromEl=$('from'),toEl=$('to'),monthEl=$('month');
 
 /* panorama + header */
 $('pano').innerHTML=scene('causeway','dusk','p1')+scene('belfast','night','p2')+scene('down','day','p3')+scene('fermanagh','dusk','p4');
-$('sub').innerHTML=`<b>${events.length} events</b> across Northern Ireland from <b>7 November 2026 to 31 December 2027</b>, from Discover Northern Ireland, Ticketmaster and whatsonni.com. Pick a month or your own dates, then save the ones you fancy.`;
+$('sub').innerHTML=`<b>${events.length} events</b> across Northern Ireland from <b>7 November 2026 to 31 December 2027</b>, from Ticketmaster and whatsonni.com. Pick a month or your own dates, then save the ones you fancy.`;
 
 /* quick picks */
 const QUICK=[
@@ -1214,7 +1207,7 @@ function chipsFor(base){
   $('genres').innerHTML=gl.length?gl.map(g=>`<button class="chip" data-g="${esc(g)}" aria-pressed="${state.genres.has(g)}">${esc(g)} <span class="n">${gc[g]||0}</span></button>`).join(''):'<span class="place">No music in this selection</span>';
   const rl=ARTS.map(g=>g[0]).filter(g=>rc[g]||state.arts.has(g));
   $('arts').innerHTML=rl.length?rl.map(g=>`<button class="chip" data-r="${esc(g)}" aria-pressed="${state.arts.has(g)}">${esc(g)} <span class="n">${rc[g]||0}</span></button>`).join(''):'<span class="place">None in this selection</span>';
-  $('srcs').innerHTML=[['all','Everything'],['dni','Discover NI'],['tm','Ticketmaster'],['won','whatsonni.com'],['sk','Skiddle'],['local','Added by organisers'],['both','On 2+ sites']].filter(([k])=>!(k==='sk'&&!events.some(e=>e.sk))&&!(k==='local'&&!events.some(e=>e.local))).map(([k,l])=>`<button class="chip" data-s="${k}" aria-pressed="${state.src===k}">${l}</button>`).join('');
+  $('srcs').innerHTML=[['all','Everything'],['tm','Ticketmaster'],['won','whatsonni.com'],['sk','Skiddle'],['local','Added by organisers'],['both','On 2+ sites']].filter(([k])=>!(k==='sk'&&!events.some(e=>e.sk))&&!(k==='local'&&!events.some(e=>e.local))).map(([k,l])=>`<button class="chip" data-s="${k}" aria-pressed="${state.src===k}">${l}</button>`).join('');
   const wc={kids:0,adults:0,access:0};base.forEach(e=>{if(!passExcept(e,'who'))return;if(e.age==='kids')wc.kids++;if(e.age==='18+')wc.adults++;if(e.access)wc.access++});
   $('who').innerHTML=[['kids','Kids & families'],['adults','Adults only (18+)'],['access','Relaxed / accessible']].map(([k,l])=>`<button class="chip" data-w="${k}" aria-pressed="${state.who.has(k)}">${l} <span class="n">${wc[k]}</span></button>`).join('');
   const nn=events.filter(isNew).length;$('newOnly').hidden=!nn&&!state.newOnly;$('newN').textContent=nn;$('newOnly').setAttribute('aria-pressed',state.newOnly);
@@ -1360,7 +1353,7 @@ function openDlg(id){
     ${rows?`<div class="shows-wrap"><table class="shows">${rows}</table></div>`:''}
     <div class="links">
       ${e.book&&!e.shows.length?`<a class="btn tix" href="${esc(e.book)}" target="_blank" rel="noopener">🎟 Tickets &amp; booking</a>`:''}
-      ${e.info?`<a class="btn" href="${e.info}" target="_blank" rel="noopener">Discover NI listing</a>`:''}
+      ${e.info?`<a class="btn" href="${e.info}" target="_blank" rel="noopener">More info</a>`:''}
       ${e.wonUrl?`<a class="btn" href="${e.wonUrl}" target="_blank" rel="noopener">whatsonni.com listing</a>`:''}
       <button class="btn" data-save="${e.id}" aria-pressed="${saved.has(e.id)}">${saved.has(e.id)?'★ Saved':'☆ Save to my plan'}</button>
     </div>
