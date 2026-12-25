@@ -253,6 +253,7 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
   </aside>
   <main>
     <div class="summary"><span class="count" id="count"></span><span class="range" id="range"></span><button class="reset" id="followSearch" hidden>➕ Follow this search</button><button class="chip" id="mapBtn" aria-pressed="false" aria-controls="mapbox">🗺 Map</button></div>
+    <p class="note" style="margin:0 0 10px">Some ticket links may earn us a small commission. It doesn't change the price you pay.</p>
     <div id="mapbox" class="mapbox" hidden></div>
     <div id="picks"></div>
     <div id="results"></div>
@@ -1357,6 +1358,7 @@ function openDlg(id){
       ${e.wonUrl?`<a class="btn" href="${e.wonUrl}" target="_blank" rel="noopener">whatsonni.com listing</a>`:''}
       <button class="btn" data-save="${e.id}" aria-pressed="${saved.has(e.id)}">${saved.has(e.id)?'★ Saved':'☆ Save to my plan'}</button>
     </div>
+    ${e.shows.length||e.book?'<p class="note" style="margin:0">Some ticket links may earn us a small commission. It doesn&#39;t change the price you pay.</p>':''}
     <div class="links">
       <a class="btn" href="${gcalUrl(e)}" target="_blank" rel="noopener">📅 Add to Google Calendar</a>
       ${IN_ARTIFACT?'':`<button class="btn" data-ics="${e.id}">📅 Apple / Outlook calendar</button>`}
