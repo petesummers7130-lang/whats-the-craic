@@ -1,5 +1,16 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>What's the Craic</title>
+<meta name="description" content="Gigs, comedy, sport, theatre and days out across Northern Ireland, all in one free guide.">
+<link rel="canonical" href="https://whatsthecraic.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="What's the Craic">
+<meta property="og:title" content="What's the Craic: what's on across Northern Ireland">
+<meta property="og:description" content="Gigs, comedy, sport, theatre and days out across Northern Ireland, all in one free guide.">
+<meta property="og:url" content="https://whatsthecraic.netlify.app/">
+<meta property="og:image" content="https://whatsthecraic.netlify.app/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#13232a">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -203,6 +214,7 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
 <header class="top wrap">
   <div class="brand"><h1>What's the <span>Craic</span></h1></div>
   <p class="sub" id="sub"></p>
+  <button class="chip" id="shareApp" type="button" style="margin-top:10px">Share this app</button>
 </header>
 
 <div class="bar">
@@ -1394,7 +1406,12 @@ dlg.addEventListener('click',e=>{
   if(s){const id=s.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);persist();s.textContent=saved.has(id)?'★ Saved':'☆ Save to my plan';render()}
 });
 
+$('shareApp').addEventListener('click',async()=>{const b=$('shareApp'),url='https://whatsthecraic.netlify.app/',text="See what's on across Northern Ireland";
+  if(navigator.share){try{await navigator.share({title:"What's the Craic",text,url});return}catch(err){if(err.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(url);b.textContent='Link copied'}catch(err){b.textContent=url}
+  setTimeout(()=>{b.textContent='Share this app'},4000)});
 setRange(WIN_START,WIN_END,'all');
+
 dlg.addEventListener('close',()=>{if(location.hash.startsWith('#e'))try{history.replaceState(null,'',location.pathname+location.search)}catch(err){}});
 function openFromHash(){const m=location.hash.match(/^#e([a-z0-9]+)$/i);if(m&&events.some(x=>x.id===m[1]))openDlg(m[1])}
 window.addEventListener('hashchange',openFromHash);openFromHash();
