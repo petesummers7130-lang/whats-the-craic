@@ -288,7 +288,7 @@ footer{color:var(--muted);font-size:12px;padding-block:0 40px}
 <script src="data.87eabf2c43.js"></script>
 <script>
 window.__craicBoot=function(){
-const WIN_START=new Date(2026,10,7), WIN_END=new Date(2027,11,31);
+const WIN_END=new Date(2027,11,31), WIN_START=(()=>{const n=new Date(),t=new Date(n.getFullYear(),n.getMonth(),n.getDate()),a=new Date(2026,10,7);return t<a||t>WIN_END?a:t})(); /* starts today, so finished events drop off */
 const MON={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};
 const DAY=864e5;
 const day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
@@ -1056,10 +1056,11 @@ function wxFor(e,d){const day=d||(e.start>=TODAY?e.start:TODAY);const w=(WXD[e.a
 const $=id=>document.getElementById(id);
 const fromEl=$('from'),toEl=$('to'),monthEl=$('month');
 [fromEl,toEl].forEach(el=>{el.min=iso(WIN_START);el.max=iso(WIN_END)});
+[...monthEl.options].forEach(o=>{if(/^\d/.test(o.value)&&o.value<iso(WIN_START).slice(0,7))o.remove()});
 
 /* panorama + header */
 $('pano').innerHTML=scene('causeway','dusk','p1')+scene('belfast','night','p2')+scene('down','day','p3')+scene('fermanagh','dusk','p4');
-$('sub').innerHTML=`<b>${events.length} events</b> across Northern Ireland from <b>7 November 2026 to 31 December 2027</b>, from Ticketmaster and whatsonni.com. Pick a month or your own dates, then save the ones you fancy.`;
+$('sub').innerHTML=`<b>${events.filter(e=>e.end>=WIN_START).length} events</b> across Northern Ireland from <b>${fmt(WIN_START,{day:"numeric",month:"long",year:"numeric"})} to 31 December 2027</b>, from Ticketmaster and whatsonni.com. Pick a month or your own dates, then save the ones you fancy.`;
 
 /* quick picks */
 const QUICK=[
