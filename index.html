@@ -354,7 +354,9 @@ const pdate=s=>{const m=s.trim().match(/(\d{1,2}) (\w{3}) (\d{4})/);return new D
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/['’]/g,'').replace(/[&+]/g,' and ').replace(/[^a-z0-9]+/g,' ').trim().replace(/^the /,'');
 const compact=s=>norm(s).replace(/ /g,'');
 const TM_AFF=(typeof TM_AFFILIATE!=='undefined'&&TM_AFFILIATE)||'';
-const withAff=u=>TM_AFF&&/ticketmaster\./i.test(u)?TM_AFF.replace('{url}',encodeURIComponent(u)):u;
+/* Ticketmaster's affiliate programme also covers Universe and Ticketweb */
+const TM_HOST=/(^|\.)(ticketmaster|universe|ticketweb)\.[a-z.]+$/i;
+const withAff=u=>{if(!TM_AFF)return u;try{return TM_HOST.test(new URL(u).hostname)?TM_AFF.replace('{url}',encodeURIComponent(u)):u}catch(err){return u}};
 /* Outbound links: Skiddle affiliate, and a tag on everything else so venues see visitors came from What's the Craic */
 const SK_AFF=(typeof SK_AFFILIATE!=='undefined'&&SK_AFFILIATE)||'';
 const affPrefix=t=>t&&t.includes('{url}')?t.split('{url}')[0]:'';
@@ -363,7 +365,7 @@ function outbound(u){
   let x;try{x=new URL(u,location.href)}catch(err){return u}
   if(!/^https?:$/.test(x.protocol)||x.host===location.host||NO_TAG.test(x.hostname)) return u;
   if([affPrefix(TM_AFF),affPrefix(SK_AFF)].some(p=>p&&u.startsWith(p))) return u;
-  if(/(^|\.)ticketmaster\./i.test(x.hostname)&&TM_AFF) return withAff(u);
+  if(TM_HOST.test(x.hostname)&&TM_AFF) return withAff(u);
   if(/(^|\.)skiddle\.com$/i.test(x.hostname)&&SK_AFF){
     if(SK_AFF.includes('{url}')) return SK_AFF.replace('{url}',encodeURIComponent(u));
     const q=SK_AFF.replace(/^[?&]/,'').split('=');if(q.length===2){x.searchParams.set(q[0],q[1]);return x.href}

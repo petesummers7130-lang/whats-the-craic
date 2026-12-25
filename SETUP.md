@@ -45,7 +45,7 @@ Redeploy after adding them.
 
 ## Ticketmaster affiliate links (optional)
 
-If you join Ticketmaster's affiliate programme, find the line `const TM_AFFILIATE = '';` near the end of the data file and paste the deep-link format from your affiliate dashboard, with `{url}` where the event link goes. Ticketmaster links in the app will then go through it.
+If you join Ticketmaster's affiliate programme, find the line `const TM_AFFILIATE = '';` near the end of the data file and paste the deep-link format from your affiliate dashboard, with `{url}` where the event link goes. Ticketmaster, Universe and Ticketweb links in the app will then go through it (the programme covers all three).
 
 ## Skiddle affiliate links (optional)
 
